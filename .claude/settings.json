@@ -1,0 +1,27 @@
+{
+	"permissions": {
+		"allow": [
+			"Bash(node cli/svf.mjs:*)",
+			"Bash(npm run svf:*)",
+			"Bash(npm install)",
+			"Bash(npm test)",
+			"Bash(python -I pipeline/run.py:*)",
+			"Bash(python -I -X utf8 pipeline/run.py:*)",
+			"Bash(python -I -m pytest:*)",
+			"Bash(ffmpeg:*)",
+			"Bash(ffprobe:*)",
+			"Bash(git status:*)",
+			"Bash(git diff:*)",
+			"Bash(git log:*)",
+			"Bash(git show:*)",
+			"Bash(git ls-tree:*)"
+		],
+		"ask": [
+			"Bash(node cli/svf.mjs publish:*)",
+			"Bash(git push:*)",
+			"Bash(git commit:*)",
+			"Bash(git reset:*)",
+			"Bash(git clean:*)"
+		]
+	}
+}

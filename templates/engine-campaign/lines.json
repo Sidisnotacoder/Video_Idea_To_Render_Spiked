@@ -1,0 +1,9 @@
+{
+	"voices": {
+		"narrator": { "voice": "en-US-AndrewNeural", "rate": "-10%" }
+	},
+	"lines": {
+		"N1": { "voice": "narrator", "text": "Replace this with the first spoken line." },
+		"N2": { "voice": "narrator", "text": "Replace this with the second spoken line." }
+	}
+}

@@ -1,0 +1,601 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 115,
+	"sections": {
+		"hook": [
+			0,
+			8
+		],
+		"stage": [
+			8,
+			107
+		],
+		"end": [
+			107,
+			115
+		]
+	},
+	"hook": [
+		"You're mid-meeting.",
+		"And you can't find the setting."
+	],
+	"stage": {
+		"parts": {
+			"live": 0,
+			"objectives": 6.25,
+			"bridge": 23.75,
+			"autopilot": 26.25,
+			"rapid": 46.25,
+			"tag": 57.5
+		},
+		"lowerThird": {
+			"from": 0.8,
+			"to": 4.5,
+			"text": "Your Digital Colleagues are already in the meeting."
+		},
+		"click": 5.7,
+		"open": 6.3,
+		"camera": [
+			{
+				"t": 0,
+				"x": 650,
+				"y": 640,
+				"z": 1.5
+			},
+			{
+				"t": 1.4,
+				"x": 650,
+				"y": 660,
+				"z": 1.48
+			},
+			{
+				"t": 3.2,
+				"x": 1270,
+				"y": 430,
+				"z": 1.5
+			},
+			{
+				"t": 4.7,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 7,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 8.4,
+				"x": 1020,
+				"y": 560,
+				"z": 1.08
+			},
+			{
+				"t": 9.2,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 11.4,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 12.4,
+				"x": 900,
+				"y": 560,
+				"z": 1.16
+			},
+			{
+				"t": 21.4,
+				"x": 900,
+				"y": 560,
+				"z": 1.16
+			},
+			{
+				"t": 22.2,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 23.6,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 24.4,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 27.6,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 29.2,
+				"x": 662,
+				"y": 430,
+				"z": 1.45
+			},
+			{
+				"t": 32.6,
+				"x": 662,
+				"y": 430,
+				"z": 1.45
+			},
+			{
+				"t": 33.4,
+				"x": 1180,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 36.4,
+				"x": 1180,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 37,
+				"x": 940,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 38,
+				"x": 960,
+				"y": 540,
+				"z": 1
+			},
+			{
+				"t": 44.6,
+				"x": 960,
+				"y": 540,
+				"z": 1
+			},
+			{
+				"t": 46,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 47,
+				"x": 1000,
+				"y": 360,
+				"z": 1.2
+			},
+			{
+				"t": 51.6,
+				"x": 1000,
+				"y": 360,
+				"z": 1.2
+			},
+			{
+				"t": 52.6,
+				"x": 800,
+				"y": 600,
+				"z": 1.2
+			},
+			{
+				"t": 56.8,
+				"x": 800,
+				"y": 600,
+				"z": 1.2
+			},
+			{
+				"t": 57.8,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			}
+		]
+	},
+	"objectives": {
+		"question": "How do I see my meeting objectives?",
+		"ask": 6.9,
+		"voice": "concierge/ref1-voice.wav",
+		"voiceAt": 8.6,
+		"voiceFrom": 0,
+		"voiceLen": 13,
+		"avatar": {
+			"src": "concierge/ref1.mp4",
+			"from": 0.4,
+			"to": 9.5
+		},
+		"captions": [
+			{
+				"from": 0,
+				"to": 3,
+				"text": "I hear you. To check your meeting objectives,"
+			},
+			{
+				"from": 3,
+				"to": 5.7,
+				"text": "you'll want to head over to the Digital Colleague tab."
+			},
+			{
+				"from": 5.7,
+				"to": 9,
+				"text": "From there, just scroll down to the meeting objectives section."
+			},
+			{
+				"from": 9,
+				"to": 13,
+				"text": "You can see your goals, categories, and any variables you've set up."
+			}
+		],
+		"steps": {
+			"chip": 0.2,
+			"sheet": 3,
+			"tab": 3.9,
+			"scroll": 6,
+			"goals": 9,
+			"close": 13.4,
+			"done": 13.9
+		},
+		"goals": [
+			{
+				"goal": "Confirm the pilot team",
+				"category": "Qualification",
+				"vars": [
+					"Team: Operations",
+					"Seats: 25"
+				]
+			},
+			{
+				"goal": "Agree the rollout date",
+				"category": "Timeline",
+				"vars": [
+					"Target: Q1"
+				]
+			},
+			{
+				"goal": "Book the security review",
+				"category": "Next step",
+				"vars": [
+					"Owner: Daniel"
+				]
+			}
+		]
+	},
+	"bridge": {
+		"from": 23.9,
+		"to": 26.1,
+		"text": "Questions coming faster than you can type?"
+	},
+	"autopilot": {
+		"question": "How do I use Autopilot?",
+		"ask": 26.4,
+		"voice": "concierge/ref2-voice.wav",
+		"voiceAt": 28,
+		"voiceFrom": 13.45,
+		"voiceLen": 16.3,
+		"avatar": {
+			"src": "concierge/ref2.mp4",
+			"from": 9.3,
+			"to": 15.7
+		},
+		"captions": [
+			{
+				"from": 0,
+				"to": 1.6,
+				"text": "To use Autopilot mode,"
+			},
+			{
+				"from": 1.6,
+				"to": 5.07,
+				"text": "first, connect your meeting and make sure transcription is running."
+			},
+			{
+				"from": 5.07,
+				"to": 7.45,
+				"text": "Then, just select the right client profile"
+			},
+			{
+				"from": 7.45,
+				"to": 9.23,
+				"text": "and toggle Autopilot on."
+			},
+			{
+				"from": 9.23,
+				"to": 13.5,
+				"text": "From there, the system will automatically generate answer cards whenever it detects a question,"
+			},
+			{
+				"from": 13.5,
+				"to": 16.3,
+				"text": "so you can just focus on your conversation."
+			}
+		],
+		"steps": {
+			"connect": 1.6,
+			"dropdown": 5.3,
+			"pick": 6.6,
+			"toggle": 8.2,
+			"detect": 9.6,
+			"card": 10.6,
+			"done": 16.3
+		},
+		"card": {
+			"asked": "Maya asked",
+			"quote": "Does it sync with our CRM?",
+			"body": "Yes. SpikedAI syncs to your CRM automatically through the native integration, so contacts, notes and next steps land on the deal after every meeting.",
+			"sources": [
+				"Integrations Guide.pdf · p. 4",
+				"CRM Sync Setup.pdf"
+			]
+		}
+	},
+	"rapid": [
+		{
+			"at": 46.6,
+			"question": "How do I upload a presentation?",
+			"answer": "Open the Digital Colleague tab and upload it under Presentation: a PDF up to 55 pages, or an image. Your Colleague presents it in the meeting.",
+			"target": "presentation",
+			"place": "bottom"
+		},
+		{
+			"at": 52.2,
+			"question": "How do I practice this deal?",
+			"answer": "Open Deal Simulator in Features to rehearse the next conversation, or Proposal Agent to draft the proposal from this meeting.",
+			"target": "features",
+			"place": "top"
+		}
+	],
+	"tag": [
+		"Any feature. Just ask.",
+		"The Digital Concierge."
+	],
+	"meeting": {
+		"title": "SpikedAI · Product demo",
+		"link": "Meeting link · connected",
+		"startClock": 852,
+		"people": {
+			"Priya": {
+				"role": "SpikedAI",
+				"hue": 350
+			},
+			"Daniel": {
+				"role": "SpikedAI",
+				"hue": 210
+			},
+			"Maya": {
+				"role": "Client",
+				"hue": 150
+			}
+		},
+		"lines": [
+			{
+				"at": -22,
+				"who": "Priya",
+				"text": "Thanks for making time today, Maya."
+			},
+			{
+				"at": -16,
+				"who": "Maya",
+				"text": "Happy to. Our ops team has been asking about this for months."
+			},
+			{
+				"at": -9,
+				"who": "Daniel",
+				"text": "I'll share my screen and walk through a live meeting."
+			},
+			{
+				"at": -3,
+				"who": "Maya",
+				"text": "Can we pilot with one team first?"
+			},
+			{
+				"at": 1.5,
+				"who": "Priya",
+				"text": "Yes, we can start with your operations team."
+			},
+			{
+				"at": 5.5,
+				"who": "Maya",
+				"text": "How long does the rollout usually take?"
+			},
+			{
+				"at": 10.5,
+				"who": "Daniel",
+				"text": "We'll map that out together before the security review."
+			},
+			{
+				"at": 15.5,
+				"who": "Priya",
+				"text": "Let me pull up our objectives for today."
+			},
+			{
+				"at": 20.5,
+				"who": "Maya",
+				"text": "Our data needs to stay in our own CRM."
+			},
+			{
+				"at": 24.2,
+				"who": "Maya",
+				"text": "And what happens to our meeting notes afterwards?"
+			},
+			{
+				"at": 29.5,
+				"who": "Daniel",
+				"text": "Good question. Let me show you."
+			},
+			{
+				"at": 33,
+				"who": "Priya",
+				"text": "I'll switch Autopilot on so answers come up live."
+			},
+			{
+				"at": 37.4,
+				"who": "Maya",
+				"text": "Does it sync with our CRM?"
+			},
+			{
+				"at": 42,
+				"who": "Daniel",
+				"text": "There it is, on screen, with the source."
+			},
+			{
+				"at": 47,
+				"who": "Maya",
+				"text": "Can we see the rollout slides you mentioned?"
+			},
+			{
+				"at": 51.5,
+				"who": "Priya",
+				"text": "Sure, I'll add the rollout deck now."
+			},
+			{
+				"at": 55,
+				"who": "Daniel",
+				"text": "Next, let's rehearse the pilot proposal."
+			},
+			{
+				"at": 59,
+				"who": "Maya",
+				"text": "Send it over and we'll review it."
+			}
+		],
+		"keywords": [
+			{
+				"at": -10,
+				"text": "pilot"
+			},
+			{
+				"at": 5.8,
+				"text": "rollout"
+			},
+			{
+				"at": 10.8,
+				"text": "security review"
+			},
+			{
+				"at": 20.8,
+				"text": "CRM"
+			},
+			{
+				"at": 37.6,
+				"text": "sync"
+			},
+			{
+				"at": 47.2,
+				"text": "slides"
+			}
+		],
+		"userForecast": [
+			{
+				"at": -12,
+				"text": "Should we share the security overview now?"
+			},
+			{
+				"at": 15.8,
+				"text": "Where do we add the meeting objectives?"
+			},
+			{
+				"at": 33.2,
+				"text": "Can Autopilot answer this live?"
+			}
+		],
+		"clientForecast": [
+			{
+				"at": -3,
+				"text": "Can we pilot with one team first?"
+			},
+			{
+				"at": 5.5,
+				"text": "How long does the rollout usually take?"
+			},
+			{
+				"at": 24.2,
+				"text": "What happens to our meeting notes?"
+			},
+			{
+				"at": 37.4,
+				"text": "Does it sync with our CRM?"
+			},
+			{
+				"at": 47,
+				"text": "Can we see the rollout slides?"
+			}
+		],
+		"influence": [
+			[
+				0,
+				5.6
+			],
+			[
+				12,
+				6.4
+			],
+			[
+				30,
+				6.9
+			],
+			[
+				42,
+				7.6
+			],
+			[
+				60,
+				7.9
+			]
+		]
+	},
+	"foley": {
+		"whoosh": [
+			7.6,
+			99.6
+		],
+		"click": [
+			17.12
+		],
+		"open": [
+			18.1
+		],
+		"chime": [
+			44,
+			65.9
+		],
+		"tick": [
+			19.04,
+			50.24,
+			82.56,
+			91.52
+		],
+		"pop": [
+			69.76,
+			88.64
+		],
+		"impact": [
+			108.39
+		]
+	},
+	"duck": [
+		[
+			21.5,
+			42.8,
+			0.3
+		],
+		[
+			52.6,
+			79.2,
+			0.3
+		],
+		[
+			82.4,
+			99.5,
+			0.75
+		]
+	]
+}

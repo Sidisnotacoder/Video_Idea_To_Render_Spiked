@@ -1,0 +1,29 @@
+{
+	"name": "spiked-video-framework",
+	"private": true,
+	"version": "0.1.0",
+	"description": "Spiked video framework: idea -> brief -> script -> voice -> timeline -> score -> render -> QA, for campaign ads and website films.",
+	"type": "module",
+	"bin": {
+		"svf": "cli/svf.mjs"
+	},
+	"workspaces": [
+		"engine"
+	],
+	"engines": {
+		"node": ">=22"
+	},
+	"volta": {
+		"node": "24.11.1"
+	},
+	"scripts": {
+		"svf": "node cli/svf.mjs",
+		"doctor": "node cli/svf.mjs doctor",
+		"studio": "node cli/svf.mjs studio",
+		"test": "node cli/svf.mjs test",
+		"setup": "npm install && python -m venv .venv && node cli/svf.mjs setup-python"
+	},
+	"dependencies": {
+		"aws4fetch": "^1.0.20"
+	}
+}

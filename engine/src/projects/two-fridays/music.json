@@ -1,0 +1,8 @@
+{
+	"targetBpm": 100,
+	"drums": 1.0,
+	"brightness": 1.0,
+	"musicDb": -23,
+	"voiceDuckDb": 13,
+	"seed": 7
+}

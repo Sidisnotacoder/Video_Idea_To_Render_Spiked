@@ -1,0 +1,47 @@
+{
+	"id": "logo",
+	"type": "film",
+	"title": "Logo football sting",
+	"workspace": "films/logo",
+	"namespace": "logo",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "LogoFootball",
+			"name": "logo-football",
+			"what": "3.5 s logo sting, 16:9",
+			"placement": "end of every film"
+		},
+		"square": {
+			"id": "LogoFootballSquare",
+			"name": "logo-football-square",
+			"size": [
+				1080,
+				1080
+			],
+			"what": "3.5 s logo sting, 1:1",
+			"placement": "social"
+		},
+		"alpha": {
+			"id": "LogoFootballAlpha",
+			"name": "logo-football-alpha",
+			"kind": "alpha",
+			"what": "3.5 s logo sting, ProRes 4444 with alpha",
+			"placement": "editing overlays"
+		}
+	},
+	"fileName": "spikedai-{name}_{dir}",
+	"voice": null,
+	"score": null,
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

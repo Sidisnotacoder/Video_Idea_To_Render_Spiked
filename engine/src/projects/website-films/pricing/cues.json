@@ -1,0 +1,49 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 71,
+	"sections": {
+		"cold": [0, 4],
+		"before": [4, 12],
+		"during": [12, 20],
+		"after": [20, 26],
+		"studio": [26, 64],
+		"end": [64, 71]
+	},
+	"studio": {
+		"peel": [0, 2],
+		"money": [2, 13],
+		"bonus": [13, 18],
+		"plans": [18, 25],
+		"pay": [25, 38]
+	},
+	"vo": [
+		{ "id": "01", "beat": 0.4, "text": "Every deal has a day like this." },
+		{ "id": "02", "beat": 5, "text": "Before the call, your Digital Teammate already knows the room." },
+		{ "id": "03", "beat": 13, "text": "During it, the signals arrive while they still matter." },
+		{ "id": "04", "beat": 20.6, "text": "After it, the CRM and the follow-up are already done." },
+		{ "id": "05", "beat": 29, "text": "That whole deal barely dents a month on Business Pro. Fifty-five a seat." },
+		{ "id": "06", "beat": 39.5, "text": "And every credit goes eighteen percent further." },
+		{ "id": "07", "beat": 44.6, "text": "Start solo from twenty, or scale across the whole org." },
+		{ "id": "08", "beat": 51.4, "text": "Top up from five dollars, no overages. Pay with Stripe or Link, or on your Google Cloud bill." },
+		{ "id": "09", "beat": 64.3, "text": "SpikedAI. Your Digital Teammates." }
+	],
+	"foley": {
+		"impact": [4, 12, 20, 31, 53.2, 64],
+		"chime": [2, 28, 64.5],
+		"whoosh": [3.5, 11.5, 19.5, 25.5, 43.6, 50.6, 63.5],
+		"burst": [[10, 12]],
+		"typing": [[12.75, 14.5]],
+		"ping": [15.5, 16.25, 18.5],
+		"click": [21.5],
+		"spark": [21.5],
+		"pop": [22, 22.5, 23],
+		"blips": [[0, 1.75]],
+		"tick": [9.1, 16.25, 21.7],
+		"subdrop": [28],
+		"shimmer": [[39, 43]],
+		"slam": [31, 53.2],
+		"draw": [56.5, 57.5],
+		"final": [70.5]
+	}
+}

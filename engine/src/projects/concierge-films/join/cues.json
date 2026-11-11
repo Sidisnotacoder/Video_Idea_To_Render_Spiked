@@ -1,0 +1,203 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 125,
+	"sections": { "hook": [0, 8], "stage": [8, 117], "end": [117, 125] },
+	"short": {
+		"beats": 96,
+		"sections": { "hook": [0, 8], "stage": [8, 88], "end": [88, 96] },
+		"warp": [[0, 0], [8.5, 11.8], [11.3, 15.6], [23.8, 32.0], [28.2, 37.9], [36.8, 50.3], [42.8, 58.6], [47.4, 64.6], [50.0, 68.125]],
+		"impactBeat": [89.39],
+		"focus": [
+			{ "t": 0, "x": 960, "y": 540, "rx": 700, "ry": 420 },
+			{ "t": 1.6, "x": 960, "y": 540, "rx": 760, "ry": 440 },
+			{ "t": 10.6, "x": 960, "y": 540, "rx": 760, "ry": 440 },
+			{ "t": 11.6, "x": 960, "y": 540, "rx": 560, "ry": 320 },
+			{ "t": 15.6, "x": 960, "y": 540, "rx": 560, "ry": 320 },
+			{ "t": 16.5, "x": 960, "y": 540, "rx": 640, "ry": 380 },
+			{ "t": 24.8, "x": 960, "y": 540, "rx": 640, "ry": 380 },
+			{ "t": 25.8, "x": 780, "y": 417, "rx": 560, "ry": 300 },
+			{ "t": 28.4, "x": 780, "y": 417, "rx": 560, "ry": 300 },
+			{ "t": 29.0, "x": 500, "y": 500, "rx": 700, "ry": 420 },
+			{ "t": 29.8, "x": 1308, "y": 770, "rx": 480, "ry": 360 },
+			{ "t": 32.0, "x": 1308, "y": 770, "rx": 480, "ry": 360 },
+			{ "t": 32.8, "x": 960, "y": 540, "rx": 640, "ry": 400 },
+			{ "t": 38.3, "x": 960, "y": 540, "rx": 760, "ry": 440 },
+			{ "t": 58.6, "x": 960, "y": 540, "rx": 700, "ry": 420 }
+		]
+	},
+	"hook": {
+		"lines": ["Your meeting starts in five minutes.", "Your Digital Colleagues are already prepared."],
+		"event": "Pilot review · 2:00 PM"
+	},
+	"stage": {
+		"parts": { "knowledge": 0, "bridge": 11.8, "link": 15.6, "salesforce": 32.0, "calendar": 37.9, "stealth": 50.3, "payoff": 58.6, "tag": 64.6 },
+		"camera": [
+			{ "t": 0, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 0.6, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 1.6, "x": 768, "y": 640, "z": 1.25 },
+			{ "t": 5.6, "x": 778, "y": 640, "z": 1.25 },
+			{ "t": 6.4, "x": 1000, "y": 560, "z": 1.12 },
+			{ "t": 10.6, "x": 1010, "y": 560, "z": 1.12 },
+			{ "t": 11.6, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 15.6, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 16.5, "x": 505, "y": 300, "z": 1.9 },
+			{ "t": 20.2, "x": 520, "y": 300, "z": 1.9 },
+			{ "t": 21.0, "x": 960, "y": 560, "z": 1.15 },
+			{ "t": 23.0, "x": 960, "y": 560, "z": 1.15 },
+			{ "t": 23.6, "x": 505, "y": 300, "z": 1.9 },
+			{ "t": 24.8, "x": 505, "y": 300, "z": 1.9 },
+			{ "t": 25.8, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 32.0, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 32.8, "x": 1320, "y": 470, "z": 1.6 },
+			{ "t": 37.9, "x": 1320, "y": 470, "z": 1.6 },
+			{ "t": 38.3, "x": 1320, "y": 470, "z": 1.6 },
+			{ "t": 38.9, "x": 3080, "y": 522, "z": 0.93 },
+			{ "t": 40.0, "x": 3080, "y": 522, "z": 0.93 },
+			{ "t": 40.6, "x": 3220, "y": 340, "z": 1.6 },
+			{ "t": 42.3, "x": 3220, "y": 340, "z": 1.6 },
+			{ "t": 42.9, "x": 3400, "y": 684, "z": 1.5 },
+			{ "t": 44.8, "x": 3400, "y": 684, "z": 1.5 },
+			{ "t": 45.4, "x": 3205, "y": 560, "z": 1.15 },
+			{ "t": 50.0, "x": 3205, "y": 560, "z": 1.15 },
+			{ "t": 50.3, "x": 3205, "y": 560, "z": 1.15 },
+			{ "t": 50.9, "x": 800, "y": 590, "z": 1.2 },
+			{ "t": 58.6, "x": 800, "y": 590, "z": 1.2 },
+			{ "t": 59.2, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 61.4, "x": 960, "y": 522, "z": 0.93 },
+			{ "t": 62.0, "x": 1152, "y": 560, "z": 1.25 },
+			{ "t": 64.6, "x": 1152, "y": 560, "z": 1.25 },
+			{ "t": 65.4, "x": 960, "y": 522, "z": 0.93 }
+		]
+	},
+	"lines": [
+		{ "from": 0.8, "to": 5.6, "text": "Ground every answer in your own documents." },
+		{ "from": 6.4, "to": 11.0, "text": "Bring your Salesforce pipeline into the room.", "logo": "logos/salesforce.png" },
+		{ "from": 16.6, "to": 22.2, "text": "Paste the link. Connect. Admit." },
+		{ "from": 24.9, "to": 28.8, "text": "Works in Google Meet, Zoom and Microsoft Teams.", "logos": ["logos/googlemeet.svg", "logos/zoom.png", "logos/teams.png"] },
+		{ "from": 29.4, "to": 31.8, "text": "Summon your Digital Colleague on camera." },
+		{ "from": 32.8, "to": 37.6, "text": "Link the meeting to its Salesforce opportunity.", "logo": "logos/salesforce.png" },
+		{ "from": 39.4, "to": 43.6, "text": "Or let your calendar invite it." },
+		{ "from": 44.6, "to": 49.8, "text": "Spiked waits for your meeting to actually start before joining." },
+		{ "from": 51.2, "to": 54.8, "text": "Meeting in person? Switch to In-Person Mode." },
+		{ "from": 55.2, "to": 58.4, "text": "The desktop app records the conversation in the room." }
+	],
+	"knowledge": {
+		"open": 0.9,
+		"close": 10.8,
+		"kb": [2.0, 5.2],
+		"docs": [
+			{ "name": "Security Overview.pdf", "folder": 0, "land": 2.2 },
+			{ "name": "Rollout Plan.docx", "folder": 1, "land": 2.7 },
+			{ "name": "Product FAQ.pdf", "folder": 2, "land": 3.2 },
+			{ "name": "spiked.ai", "folder": 3, "land": 3.7, "web": true }
+		],
+		"folders": ["Security", "Rollout", "Product", "Websites"],
+		"sfAt": 6.0,
+		"clientAt": 9.2,
+		"opportunity": {
+			"name": "SpikedAI · Pilot rollout",
+			"rows": [["Stage", "Proposal"], ["Close date", "Nov 14"], ["Owner", "Priya Raman"], ["Next step", "Security review"]]
+		}
+	},
+	"answer": {
+		"at": 28.0,
+		"quote": "Can we start with the rollout plan?",
+		"body": "The rollout starts with one pilot team for two weeks, then expands team by team once the security review is signed off.",
+		"source": "Rollout Plan.docx"
+	},
+	"bridge": { "from": 11.8, "to": 15.4, "text": "Now, get it into the meeting.", "chips": [[12.8, "Paste a link"], [13.2, "Let your calendar invite it"], [13.6, "Record in person"]] },
+	"numerals": [
+		{ "n": 1, "at": 15.6, "until": 31.8, "label": "Paste a link" },
+		{ "n": 2, "at": 37.9, "until": 50.1, "label": "Let your calendar invite it", "left": true },
+		{ "n": 3, "at": 50.3, "until": 58.4, "label": "Record in person" }
+	],
+	"link": {
+		"orbit": [16.3, 18.2],
+		"snap": 18.0,
+		"type": 18.1,
+		"connect": 19.9,
+		"window": [20.6, 23.3],
+		"ask": 21.2,
+		"admit": 22.4,
+		"joined": 22.7,
+		"live": 23.8,
+		"toast": [24.0, 27.2],
+		"summon": 29.2
+	},
+	"salesforce": {
+		"tab": 32.4,
+		"dropdown": 33.6,
+		"pick": 34.4,
+		"analyze": 35.2,
+		"opportunities": [["SpikedAI · Pilot rollout", "Proposal"], ["SpikedAI · Team expansion", "Discovery"], ["SpikedAI · Renewal", "Negotiation"]],
+		"analysis": [["Stage", "Proposal · 60%"], ["Next step", "Security review, week of Nov 2"]],
+		"risks": ["Rollout date not agreed yet", "Security review still pending"],
+		"tasks": [["Send the rollout plan to Maya", "Due Nov 3"], ["Book the security review", "Due Nov 5"]]
+	},
+	"calendar": {
+		"drop": 39.0,
+		"toggles": [40.9, 41.4, 41.9],
+		"event": 43.0,
+		"invite": 43.9,
+		"ff": [45.4, 47.2],
+		"joined": 47.5
+	},
+	"stealth": { "from": 50.5, "online": 52.0, "inperson": 52.0 },
+	"payoff": {
+		"triptych": [58.6, 61.3],
+		"create": 62.2,
+		"tasks": [62.5, 62.8],
+		"synced": 63.2,
+		"lines": ["In the meeting. Grounded in your knowledge.", "Synced to Salesforce."]
+	},
+	"tag": ["Three ways in.", "Zero setup on the call."],
+	"foley": {
+		"whoosh": [11.8, 15.6, 38.3, 50.3, 58.6, 64.6],
+		"tick": [12.8, 13.2, 13.6, 15.6, 37.9, 50.3],
+		"pop": [2.2, 2.7, 3.2, 3.7, 6.4, 22.7, 39.2, 41.6, 62.5, 62.8],
+		"click": [19.9, 22.4, 29.2, 33.6, 34.4, 35.2, 40.9, 41.4, 41.9, 43.0, 43.9, 52.0, 62.2],
+		"chime": [5.2, 23.8, 47.5, 63.2],
+		"impactBeat": [118.39]
+	},
+	"meeting": {
+		"title": "SpikedAI · Pilot review",
+		"link": "meet.google.com/qxa-hbtr-wke",
+		"startClock": -20,
+		"people": {
+			"Priya": { "role": "SpikedAI", "hue": 350 },
+			"Daniel": { "role": "SpikedAI", "hue": 210 },
+			"Maya": { "role": "Client", "hue": 150 }
+		},
+		"lines": [
+			{ "at": 24.6, "who": "Priya", "text": "Hi Maya, thanks for joining. Daniel's here too." },
+			{ "at": 27.2, "who": "Maya", "text": "Great. Can we start with the rollout plan?" },
+			{ "at": 30.0, "who": "Daniel", "text": "Sure. We'd begin with one pilot team." },
+			{ "at": 32.8, "who": "Maya", "text": "Which opportunity is this tracked under?" },
+			{ "at": 35.6, "who": "Priya", "text": "It's linked to our pilot in Salesforce." },
+			{ "at": 38.4, "who": "Maya", "text": "Good. And the security review?" },
+			{ "at": 52.6, "who": "Daniel", "text": "Let's go through the timeline together." },
+			{ "at": 55.5, "who": "Maya", "text": "Week one is the pilot team, then the wider rollout." },
+			{ "at": 57.4, "who": "Priya", "text": "I'll note the security review for week two." },
+			{ "at": 59.6, "who": "Daniel", "text": "I'll create the follow-up tasks now." },
+			{ "at": 62.4, "who": "Maya", "text": "Perfect, send them over." }
+		],
+		"keywords": [
+			{ "at": 27.4, "text": "rollout" },
+			{ "at": 30.2, "text": "pilot team" },
+			{ "at": 33.0, "text": "Salesforce" },
+			{ "at": 38.6, "text": "security review" },
+			{ "at": 55.7, "text": "timeline" }
+		],
+		"userForecast": [
+			{ "at": 26.0, "text": "Share the rollout plan next?" },
+			{ "at": 33.2, "text": "Link the pilot opportunity?" }
+		],
+		"clientForecast": [
+			{ "at": 27.2, "text": "Can we start with the rollout plan?" },
+			{ "at": 32.8, "text": "Which opportunity is this tracked under?" },
+			{ "at": 38.4, "text": "And the security review?" }
+		],
+		"influence": [[0, 0], [24, 0], [26, 5.2], [36, 6.6], [62, 7.8]]
+	}
+}

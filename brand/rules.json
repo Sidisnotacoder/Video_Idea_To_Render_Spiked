@@ -1,0 +1,57 @@
+{
+	"_about": "Machine-checked brand and delivery rules, enforced by `svf qa` / `svf render` (pipeline/svf_pipeline/qa/check_renders.py). A rule here applies to EVERY project; rules that only make sense for one campaign (for example which scenes may name Ruby) live in that project's project.json under qa.source. The human-readable reasoning is in docs/08-brand-and-copy.md.",
+
+	"delivery": {
+		"_about": "What a finished video must be. Width/height/fps come from each project.json (size, deliverFps); these are the tolerances.",
+		"lengthToleranceSeconds": 0.15,
+		"avLengthToleranceSeconds": 0.25
+	},
+
+	"loudness": {
+		"_about": "Streaming delivery: -14 LUFS integrated, true peak at most -0.5 dBTP (the encoder targets -1.6 so the AAC encode has headroom).",
+		"targetLufs": -14,
+		"toleranceLu": 0.8,
+		"maxTruePeakDbtp": -0.5
+	},
+
+	"linePace": {
+		"_about": "Words per second of a recorded line. Outside this range a take reads too fast or too slow and is flagged (warn).",
+		"minWps": 1.5,
+		"maxWps": 3.6
+	},
+
+	"blackFrames": { "minSeconds": 0.25, "pictureThreshold": 0.98 },
+
+	"speech": {
+		"_about": "A speech-recognition pass (faster-whisper) is compared with the script at each cue time.",
+		"model": "small",
+		"minMatch": 0.85,
+		"maxStartDriftSeconds": 0.6
+	},
+
+	"onScreen": {
+		"_about": "Text on screen must be readable on a phone-sized YouTube player.",
+		"minFontPx": 30
+	},
+
+	"bannedTerms": {
+		"_about": "Case-insensitive, whole-word. These claims are not allowed in any ad source or script line (security certifications the product does not hold, autonomy claims, the retired product name). See the claims truth table in each campaign (01-strategy/claims-truth-table.md): a claim must be there to be said.",
+		"patterns": ["SSO", "SAML", "SCIM", "Okta", "SOC 2", "ISO 27001", "HIPAA", "autonomous", "Digital Twin", "hallucinat\\w*", "touchless"]
+	},
+
+	"onScreenContent": {
+		"_about": "Not machine-checkable; a human or the claims-checker agent verifies these (see docs/08). Listed here so there is one place to read them.",
+		"never": [
+			"internal per-action credit costs or billing rates (public prices are fine)",
+			"company or account names on screen, even fictional ones (e.g. Northwind) and even tool names such as Slack",
+			"the words 'Digital Twin' (the product is Digital Colleague)",
+			"SSO / SAML / SCIM / SOC 2 / ISO / HIPAA claims",
+			"a claim that is not in the campaign's claims truth table",
+			"the seller's follow-up sent by Ruby (the seller sends it, never Ruby)"
+		],
+		"always": [
+			"'Illustrative scenario' on every scene that shows a made-up customer situation",
+			"UI that matches the real product (read origin/production of SpikedAI-Frontend with `git show`)"
+		]
+	}
+}

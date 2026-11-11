@@ -1,0 +1,10 @@
+node_modules
+out
+public/soundtrack.wav
+public/pricing/score.wav
+public/demo/score.wav
+public/story/score.wav
+public/concierge/score.wav
+public/concierge/ref1-voice.wav
+public/concierge/ref1-soft.wav
+public/concierge/ref2-soft.wav

@@ -1,0 +1,204 @@
+{
+	"season": "none",
+	"bpm": 96,
+	"assets": {
+		"hero": {
+			"dur": 41.95,
+			"segments": [
+				{
+					"scene": "split",
+					"from": 0,
+					"to": 36.37,
+					"p": {
+						"dimWindows": [
+							[
+								0,
+								5.85
+							],
+							[
+								13.78,
+								16.48
+							]
+						],
+						"maya": [
+							6.05,
+							8.23
+						],
+						"hold": [
+							8.63,
+							12.48
+						],
+						"rep": [
+							25.65,
+							29.95
+						],
+						"questionAt": 6.15,
+						"postponedAt": 12.78,
+						"rubyAt": 16.28,
+						"surfaceAt": 17.08,
+						"guideAt": 19.68,
+						"infoAt": 19.88,
+						"answerAt": 17.98,
+						"summaryAt": 27.65,
+						"fridayAt": 30.55,
+						"outcome": {
+							"left": "Pending technical clarification",
+							"right": "Ready for procurement"
+						}
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 0,
+					"to": 6.0,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"Q4 moves fast."
+								],
+								"from": 0.3,
+								"to": 1.54,
+								"accent": 0
+							},
+							{
+								"lines": [
+									"And sometimes,",
+									"one Friday can make",
+									"all the difference."
+								],
+								"from": 1.69,
+								"to": 5.85,
+								"accent": 2
+							}
+						]
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 13.68,
+					"to": 16.48,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"But what if",
+									"you had some help?"
+								],
+								"from": 13.78,
+								"to": 16.38,
+								"accent": 1
+							}
+						]
+					}
+				},
+				{
+					"scene": "end",
+					"from": 36.17,
+					"to": 41.95,
+					"p": {
+						"lines": [
+							"DIGITAL COLLEAGUES.",
+							"FOR YOU."
+						],
+						"sub": "",
+						"url": "BOOK YOUR LIVE DEMO → spiked.ai",
+						"cutBeat": 999
+					}
+				}
+			],
+			"vo": [
+				[
+					"W0",
+					0.3
+				],
+				[
+					"W1",
+					6.05
+				],
+				[
+					"W2",
+					8.63
+				],
+				[
+					"W4",
+					16.68
+				],
+				[
+					"W5",
+					25.65
+				],
+				[
+					"W6",
+					30.95
+				],
+				[
+					"W7",
+					37.37
+				]
+			],
+			"foley": {
+				"whoosh": [
+					0.05,
+					13.78,
+					16.28,
+					36.07
+				],
+				"tickRange": [
+					[
+						6.15,
+						7.12,
+						0.09
+					]
+				],
+				"pop": [
+					12.78,
+					17.08,
+					19.68,
+					19.88,
+					17.98,
+					27.65
+				],
+				"chime": [
+					16.58,
+					30.75
+				],
+				"impact": [
+					37.04
+				]
+			},
+			"riserAt": 36.17,
+			"music": {
+				"score": "fridays/score-hero-v9.wav",
+				"sections": [
+					[
+						"open",
+						0
+					],
+					[
+						"problem",
+						5.85
+					],
+					[
+						"build",
+						13.78
+					],
+					[
+						"lift",
+						16.28
+					],
+					[
+						"resolve",
+						30.55
+					],
+					[
+						"end",
+						37.04
+					]
+				],
+				"summaryAt": 27.65
+			},
+			"score": "fridays/score-hero-v9.wav"
+		}
+	}
+}

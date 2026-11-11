@@ -1,0 +1,43 @@
+{
+	"id": "guide",
+	"type": "film",
+	"title": "Concierge Guide",
+	"workspace": "films/guide",
+	"namespace": "guide",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "ConciergeGuide",
+			"name": "concierge-guide",
+			"what": "85 s guided tour of the Concierge",
+			"placement": "website, sales"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": {
+		"derive": [
+			{
+				"from": "concierge/ref1.mp4",
+				"filter": "voice",
+				"to": "concierge/ref1-voice.wav"
+			},
+			{
+				"from": "concierge/ref2.mp4",
+				"filter": "voice",
+				"to": "concierge/ref2-voice.wav"
+			}
+		]
+	},
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

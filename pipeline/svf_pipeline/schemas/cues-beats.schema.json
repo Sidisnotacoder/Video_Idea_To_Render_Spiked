@@ -1,0 +1,27 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "svf/cues-beats.schema.json",
+	"title": "cues.json (beat-timed films)",
+	"description": "Authored by hand on the 96 BPM / 60 fps grid. Each film adds its own scene-specific keys. See docs/04-data-formats.md.",
+	"type": "object",
+	"required": ["bpm", "fps", "beats", "sections"],
+	"properties": {
+		"bpm": { "const": 96 },
+		"fps": { "const": 60 },
+		"beats": { "type": "number", "exclusiveMinimum": 0 },
+		"sections": {
+			"type": "object",
+			"minProperties": 1,
+			"additionalProperties": { "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 2, "maxItems": 2 }
+		},
+		"vo": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"required": ["id", "beat", "text"],
+				"properties": { "id": { "type": "string" }, "beat": { "type": "number", "minimum": 0 }, "text": { "type": "string", "minLength": 1 } }
+			}
+		},
+		"foley": { "type": "object" }
+	}
+}

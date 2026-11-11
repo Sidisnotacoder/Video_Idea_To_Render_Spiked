@@ -1,0 +1,313 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 85.5,
+	"sections": {
+		"hook": [
+			0,
+			13
+		],
+		"answer": [
+			13,
+			59
+		],
+		"simple": [
+			59,
+			63.5
+		],
+		"collage": [
+			63.5,
+			77.5
+		],
+		"end": [
+			77.5,
+			85.5
+		]
+	},
+	"question": {
+		"phrases": [
+			"upload a presentation",
+			"configure my Colleague",
+			"use the Knowledge Agent",
+			"turn on Autopilot",
+			"prep for my next meeting",
+			"run the Deal Simulator",
+			"connect my calendar",
+			"see my meeting objectives"
+		],
+		"laps": 3
+	},
+	"answer": {
+		"question": "How do I see my meeting objectives?",
+		"src": "concierge/ref2.mp4",
+		"voice": "concierge/ref2-voice.wav",
+		"voiceVolume": 1,
+		"intro": 135,
+		"videoAt": 180,
+		"captions": [
+			{
+				"from": 0.3,
+				"to": 2.9,
+				"text": "Meeting objectives are your high-level business goals,"
+			},
+			{
+				"from": 2.9,
+				"to": 6.4,
+				"text": "like uncovering pain points or aligning on a budget,"
+			},
+			{
+				"from": 6.4,
+				"to": 8.7,
+				"text": "rather than just simple questions."
+			},
+			{
+				"from": 8.7,
+				"to": 12.0,
+				"text": "To set them up, go to the Digital Colleague tab,"
+			},
+			{
+				"from": 12.0,
+				"to": 15.9,
+				"text": "click Add Objective, and give it a label and a description."
+			},
+			{
+				"from": 16.0,
+				"to": 19.9,
+				"text": "You can have up to eight objectives per meeting to keep things focused."
+			},
+			{
+				"from": 20.6,
+				"to": 24.3,
+				"text": "Does that make sense, or would you like me to walk you through adding one?"
+			}
+		],
+		"camera": [
+			{
+				"t": 0.0,
+				"x": 888,
+				"y": 440,
+				"z": 1
+			},
+			{
+				"t": 0.6,
+				"x": 888,
+				"y": 440,
+				"z": 1
+			},
+			{
+				"t": 2.6,
+				"x": 1554,
+				"y": 622,
+				"z": 1.7
+			},
+			{
+				"t": 9.8,
+				"x": 1554,
+				"y": 622,
+				"z": 1.7
+			},
+			{
+				"t": 11.8,
+				"x": 888,
+				"y": 440,
+				"z": 1
+			},
+			{
+				"t": 20.0,
+				"x": 888,
+				"y": 440,
+				"z": 1
+			},
+			{
+				"t": 21.8,
+				"x": 1554,
+				"y": 622,
+				"z": 1.5
+			}
+		]
+	},
+	"collage": {
+		"lead": 5,
+		"voiceGain": 0.85,
+		"tiles": [
+			{
+				"src": "ref1",
+				"from": 14.6,
+				"crop": "center",
+				"q": "Where's the Autopilot toggle?"
+			},
+			{
+				"src": "ref2",
+				"from": 17.0,
+				"crop": "right",
+				"q": "Where are my meeting objectives?",
+				"voiceAt": 60,
+				"volume": 0.45
+			},
+			{
+				"src": "ref1",
+				"from": 0.3,
+				"crop": "left",
+				"q": "Can it join in-person meetings?"
+			},
+			{
+				"src": "ref2",
+				"from": 14.2,
+				"crop": "right",
+				"q": "How do I upload a presentation?"
+			},
+			{
+				"src": "ref1",
+				"from": 9.6,
+				"crop": "right",
+				"q": "Which client profile do I pick?",
+				"voiceAt": 115,
+				"volume": 0.4
+			},
+			{
+				"src": "ref1",
+				"from": 0.3,
+				"crop": "avatar",
+				"q": "How do I use Autopilot?",
+				"voiceAt": 0,
+				"volume": 1
+			},
+			{
+				"src": "ref2",
+				"from": 8.8,
+				"crop": "avatar",
+				"q": "How do I set my goals?",
+				"voiceAt": 170,
+				"volume": 0.4
+			},
+			{
+				"src": "ref1",
+				"from": 12.5,
+				"crop": "right",
+				"q": "How do answer cards work?",
+				"voiceAt": 225,
+				"volume": 0.4
+			},
+			{
+				"src": "ref2",
+				"from": 18.5,
+				"crop": "right",
+				"q": "How do I add an objective?"
+			},
+			{
+				"src": "ref2",
+				"from": 12.6,
+				"crop": "left",
+				"q": "Where do I find these settings?",
+				"voiceAt": 280,
+				"volume": 0.5
+			},
+			{
+				"src": "ref1",
+				"from": 5.5,
+				"crop": "left",
+				"q": "How do I connect my meeting?"
+			},
+			{
+				"src": "ref2",
+				"from": 1.0,
+				"crop": "avatar",
+				"q": "What's on my dashboard?"
+			}
+		]
+	},
+	"foley": {
+		"whoosh": [
+			12.6,
+			15.5,
+			58.7,
+			63.1
+		],
+		"chime": [
+			10.35
+		],
+		"impact": [
+			78.89
+		]
+	},
+	"duck": [
+		[
+			17.7,
+			58.7,
+			0.28
+		],
+		[
+			63.7,
+			77.2,
+			0.6
+		]
+	],
+	"sources": {
+		"ref1": {
+			"file": "assets/footage/Reference_1_new.mp4",
+			"ss": 15.6,
+			"t": 17.8,
+			"crop": [
+				72,
+				120,
+				1776,
+				880
+			],
+			"blur": [
+				[
+					862,
+					8,
+					110,
+					36,
+					0,
+					9.8
+				],
+				[
+					731,
+					8,
+					110,
+					36,
+					9.7,
+					11.4
+				],
+				[
+					709,
+					8,
+					110,
+					36,
+					11.3,
+					14.9
+				],
+				[
+					672,
+					8,
+					110,
+					36,
+					14.8,
+					99
+				]
+			]
+		},
+		"ref2": {
+			"file": "assets/footage/Reference_2_new.mp4",
+			"ss": 21.5,
+			"t": 24.3,
+			"crop": [
+				72,
+				120,
+				1776,
+				880
+			],
+			"blur": [
+				[
+					862,
+					8,
+					110,
+					36,
+					0,
+					12.4
+				]
+			]
+		}
+	}
+}

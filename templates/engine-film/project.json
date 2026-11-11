@@ -1,0 +1,20 @@
+{
+	"id": "{{id}}",
+	"type": "film",
+	"title": "{{title}}",
+	"workspace": "films/{{id}}",
+	"namespace": "{{namespace}}",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [1920, 1080],
+	"compositions": {
+		"main": { "id": "{{Id}}", "name": "{{id}}", "what": "{{title}}", "placement": "website" }
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": { "whisper": false, "source": { "bannedExclude": [] } },
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

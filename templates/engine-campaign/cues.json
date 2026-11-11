@@ -1,0 +1,15 @@
+{
+	"bpm": 96,
+	"assets": {
+		"hero": {
+			"dur": 12,
+			"segments": [
+				{ "scene": "hook", "from": 0, "to": 3, "p": { "blocks": [{ "lines": ["Your hook", "goes here."], "from": 0.3, "to": 2.8, "accent": 1 }] } },
+				{ "scene": "end", "from": 8, "to": 12, "p": { "lines": ["YOUR LINE", "GOES HERE."], "sub": "", "url": "spiked.ai", "cutBeat": 999 } }
+			],
+			"vo": [["N1", 0.4], ["N2", 4.4]],
+			"foley": { "whoosh": [0.05, 7.9], "impact": [8.87] },
+			"riserAt": 8
+		}
+	}
+}

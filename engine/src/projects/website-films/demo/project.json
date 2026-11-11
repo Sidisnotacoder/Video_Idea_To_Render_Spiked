@@ -1,0 +1,33 @@
+{
+	"id": "demo",
+	"type": "film",
+	"title": "Pricing demo (2D)",
+	"workspace": "films/demo",
+	"namespace": "demo",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "PricingDemo",
+			"name": "pricing-demo",
+			"what": "48.75 s pricing walkthrough (plans, credits, ROI, checkout)",
+			"placement": "pricing page"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": {
+		"draft": "google",
+		"final": "google"
+	},
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

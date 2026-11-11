@@ -1,0 +1,19 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 24,
+	"sections": { "hook": [0, 20], "end": [20, 24] },
+	"vo": [],
+	"foley": {
+		"blips": [],
+		"impact": [20],
+		"chime": [],
+		"whoosh": [],
+		"burst": [],
+		"click": [],
+		"spark": [],
+		"pop": [],
+		"count": [],
+		"final": [23]
+	}
+}

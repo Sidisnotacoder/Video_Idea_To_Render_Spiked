@@ -1,0 +1,195 @@
+{
+	"title": "SpikedAI · Product demo",
+	"link": "Meeting link · connected",
+	"startClock": 852,
+	"people": {
+		"Priya": {
+			"role": "SpikedAI",
+			"hue": 350
+		},
+		"Daniel": {
+			"role": "SpikedAI",
+			"hue": 210
+		},
+		"Maya": {
+			"role": "Client",
+			"hue": 150
+		}
+	},
+	"lines": [
+		{
+			"at": -22,
+			"who": "Priya",
+			"text": "Thanks for making time today, Maya."
+		},
+		{
+			"at": -16,
+			"who": "Maya",
+			"text": "Happy to. Our ops team has been asking about this for months."
+		},
+		{
+			"at": -9,
+			"who": "Daniel",
+			"text": "I'll share my screen and walk through a live meeting."
+		},
+		{
+			"at": -3,
+			"who": "Maya",
+			"text": "Can we pilot with one team first?"
+		},
+		{
+			"at": 1.5,
+			"who": "Priya",
+			"text": "Yes, we can start with your operations team."
+		},
+		{
+			"at": 5.5,
+			"who": "Maya",
+			"text": "How long does the rollout usually take?"
+		},
+		{
+			"at": 12.15,
+			"who": "Daniel",
+			"text": "We'll map that out together before the security review."
+		},
+		{
+			"at": 21.5,
+			"who": "Priya",
+			"text": "Let me pull up our objectives for today."
+		},
+		{
+			"at": 30.84,
+			"who": "Maya",
+			"text": "Our data needs to stay in our own CRM."
+		},
+		{
+			"at": 35.5,
+			"who": "Maya",
+			"text": "And what happens to our meeting notes afterwards?"
+		},
+		{
+			"at": 40.94,
+			"who": "Daniel",
+			"text": "Good question. Let me show you."
+		},
+		{
+			"at": 44.76,
+			"who": "Priya",
+			"text": "I'll switch Autopilot on so answers come up live."
+		},
+		{
+			"at": 52.7,
+			"who": "Maya",
+			"text": "Does it sync with our CRM?"
+		},
+		{
+			"at": 57.3,
+			"who": "Daniel",
+			"text": "There it is, on screen, with the source."
+		},
+		{
+			"at": 59.8,
+			"who": "Maya",
+			"text": "Can we see the rollout slides you mentioned?"
+		},
+		{
+			"at": 64.3,
+			"who": "Priya",
+			"text": "Sure, I'll add the rollout deck now."
+		},
+		{
+			"at": 67.8,
+			"who": "Daniel",
+			"text": "Next, let's rehearse the pilot proposal."
+		},
+		{
+			"at": 71.8,
+			"who": "Maya",
+			"text": "Send it over and we'll review it."
+		}
+	],
+	"keywords": [
+		{
+			"at": -10,
+			"text": "pilot"
+		},
+		{
+			"at": 5.8,
+			"text": "rollout"
+		},
+		{
+			"at": 12.71,
+			"text": "security review"
+		},
+		{
+			"at": 31.4,
+			"text": "CRM"
+		},
+		{
+			"at": 52.9,
+			"text": "sync"
+		},
+		{
+			"at": 60,
+			"text": "slides"
+		}
+	],
+	"userForecast": [
+		{
+			"at": -12,
+			"text": "Should we share the security overview now?"
+		},
+		{
+			"at": 22.06,
+			"text": "Where do we add the meeting objectives?"
+		},
+		{
+			"at": 44.98,
+			"text": "Can Autopilot answer this live?"
+		}
+	],
+	"clientForecast": [
+		{
+			"at": -3,
+			"text": "Can we pilot with one team first?"
+		},
+		{
+			"at": 5.5,
+			"text": "How long does the rollout usually take?"
+		},
+		{
+			"at": 35.5,
+			"text": "What happens to our meeting notes?"
+		},
+		{
+			"at": 52.7,
+			"text": "Does it sync with our CRM?"
+		},
+		{
+			"at": 59.8,
+			"text": "Can we see the rollout slides?"
+		}
+	],
+	"influence": [
+		[
+			0,
+			5.6
+		],
+		[
+			14.96,
+			6.4
+		],
+		[
+			41.48,
+			6.9
+		],
+		[
+			54.59,
+			7.6
+		],
+		[
+			72.8,
+			7.9
+		]
+	]
+}

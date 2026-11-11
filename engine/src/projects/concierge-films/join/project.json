@@ -1,0 +1,36 @@
+{
+	"id": "join",
+	"type": "film",
+	"title": "Join a meeting guide",
+	"workspace": "films/join",
+	"namespace": "join",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "JoinGuide",
+			"name": "join-meeting",
+			"what": "78 s guide to joining a meeting",
+			"placement": "website, sales"
+		},
+		"short": {
+			"id": "JoinGuideShort",
+			"name": "join-meeting-short",
+			"what": "60 s cut (stage seconds warped)",
+			"placement": "social"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

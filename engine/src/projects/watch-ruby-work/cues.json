@@ -1,0 +1,989 @@
+{
+	"brand": {
+		"name": "Ruby",
+		"cta": "Try Ruby → spiked.ai/ruby"
+	},
+	"bpm": 96,
+	"ruby": {
+		"clip": null
+	},
+	"week": {
+		"days": [
+			"MON",
+			"TUE",
+			"WED",
+			"THU",
+			"FRI"
+		],
+		"events": [
+			{
+				"day": 0,
+				"y": 215,
+				"h": 150,
+				"title": "Pipeline review",
+				"time": "9:00 AM"
+			},
+			{
+				"day": 0,
+				"y": 560,
+				"h": 190,
+				"title": "Customer onboarding",
+				"time": "1:30 PM"
+			},
+			{
+				"day": 1,
+				"y": 300,
+				"h": 140,
+				"title": "Pilot kickoff",
+				"time": "10:00 AM"
+			},
+			{
+				"day": 1,
+				"y": 600,
+				"h": 150,
+				"title": "Security review",
+				"time": "2:00 PM"
+			},
+			{
+				"day": 2,
+				"y": 215,
+				"h": 190,
+				"title": "Leadership sync",
+				"time": "9:30 AM"
+			},
+			{
+				"day": 2,
+				"y": 480,
+				"h": 150,
+				"title": "Renewal call",
+				"time": "12:00 PM"
+			},
+			{
+				"day": 3,
+				"y": 260,
+				"h": 150,
+				"title": "Product walkthrough",
+				"time": "10:30 AM"
+			},
+			{
+				"day": 3,
+				"y": 540,
+				"h": 170,
+				"title": "Partner intro",
+				"time": "2:30 PM"
+			},
+			{
+				"day": 4,
+				"y": 230,
+				"h": 160,
+				"title": "Quarterly review",
+				"time": "9:00 AM"
+			},
+			{
+				"day": 4,
+				"y": 520,
+				"h": 170,
+				"title": "Team retro",
+				"time": "1:00 PM"
+			}
+		]
+	},
+	"deal": {
+		"name": "Pilot rollout",
+		"stages": [
+			"Discovery",
+			"Demo",
+			"Proposal",
+			"Negotiation",
+			"Closed"
+		],
+		"active": 2,
+		"nextStep": "Security review"
+	},
+	"crm": {
+		"title": "Your CRM",
+		"opportunity": [
+			"Pilot rollout",
+			"Proposal"
+		],
+		"analysis": [
+			[
+				"Stage",
+				"Proposal"
+			],
+			[
+				"Next step",
+				"Security review"
+			],
+			[
+				"Contact",
+				"Maya, client lead"
+			]
+		],
+		"risks": [
+			"Security review not yet booked",
+			"Pricing sheet not shared"
+		],
+		"tasks": [
+			[
+				"Send rollout plan to Maya",
+				"Tomorrow"
+			],
+			[
+				"Book security review",
+				"Fri"
+			],
+			[
+				"Share pilot pricing sheet",
+				"Mon"
+			]
+		]
+	},
+	"meeting": {
+		"title": "Onboarding review",
+		"source": "Rollout Plan.docx"
+	},
+	"summary": {
+		"title": "One summary across the week",
+		"button": "Request Combined Summary",
+		"columns": [
+			[
+				"Themes",
+				[
+					"Onboarding timeline",
+					"Security review"
+				]
+			],
+			[
+				"Open questions",
+				[
+					"Pilot pricing sheet",
+					"Rollout owners"
+				]
+			],
+			[
+				"Next steps",
+				[
+					"Send rollout plan",
+					"Book security review"
+				]
+			]
+		]
+	},
+	"assets": {
+		"cutA": {
+			"dur": 30.0,
+			"segments": [
+				{
+					"scene": "deal",
+					"from": 0,
+					"to": 5.61,
+					"p": {
+						"msg": {
+							"who": "Maya",
+							"text": "Can you walk us through onboarding?",
+							"at": 1.0
+						},
+						"shudder": 3.28,
+						"tin": 0.01
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 0,
+					"to": 5.31,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"Everyone’s seen AI",
+									"answer a question."
+								],
+								"from": 0.35,
+								"to": 3.13,
+								"accent": 1
+							},
+							{
+								"lines": [
+									"Watch it move",
+									"a deal forward."
+								],
+								"from": 3.28,
+								"to": 5.21,
+								"accent": 1
+							}
+						]
+					}
+				},
+				{
+					"scene": "meeting",
+					"from": 5.11,
+					"to": 16.26,
+					"p": {
+						"speak": [
+							{
+								"who": "maya",
+								"from": 5.74,
+								"to": 7.34
+							},
+							{
+								"who": "priya",
+								"from": 7.69,
+								"to": 10.09
+							},
+							{
+								"who": "ruby",
+								"from": 10.54,
+								"to": 16.16
+							}
+						],
+						"evidenceAt": 11.64,
+						"ruby": [
+							10.54,
+							16.16
+						]
+					}
+				},
+				{
+					"scene": "action",
+					"from": 15.96,
+					"to": 21.96,
+					"p": {
+						"analyze": [
+							17.11,
+							18.31
+						],
+						"create": 18.61,
+						"tasks": [
+							18.96,
+							19.31,
+							19.66
+						],
+						"toast": 19.91,
+						"nextStep": 20.31,
+						"cursor": true
+					}
+				},
+				{
+					"scene": "week",
+					"from": 21.66,
+					"to": 27.15,
+					"p": {
+						"drop": [
+							21.66,
+							22.46
+						],
+						"done": [
+							[
+								0,
+								0
+							],
+							[
+								22.16,
+								0
+							],
+							[
+								24.06,
+								10
+							]
+						],
+						"chips": [
+							{
+								"at": 22.61,
+								"label": "Answer sourced",
+								"ev": 0
+							},
+							{
+								"at": 23.06,
+								"label": "3 tasks in your CRM",
+								"ev": 1
+							},
+							{
+								"at": 23.51,
+								"label": "Follow-up drafted",
+								"ev": 2
+							}
+						],
+						"counter": [
+							22.16,
+							27.0,
+							"n"
+						],
+						"tag": [
+							22.16,
+							27.0
+						],
+						"ff": [
+							22.16,
+							24.06
+						],
+						"fly": [
+							24.29,
+							25.44
+						],
+						"tilt": true
+					}
+				},
+				{
+					"scene": "summary",
+					"from": 24.29,
+					"to": 27.15,
+					"p": {
+						"open": 25.09
+					}
+				},
+				{
+					"scene": "end",
+					"from": 27.0,
+					"to": 30.0,
+					"p": {}
+				}
+			],
+			"vo": [
+				[
+					"VO-A1",
+					0.35
+				],
+				[
+					"VO-A2",
+					3.28
+				],
+				[
+					"MAYA",
+					5.74
+				],
+				[
+					"PRIYA",
+					7.69
+				],
+				[
+					"RUBY",
+					10.54
+				],
+				[
+					"VO-1",
+					16.96
+				],
+				[
+					"VO-P1",
+					22.06
+				],
+				[
+					"VO-P2",
+					24.44
+				],
+				[
+					"VO-END",
+					28.9
+				]
+			],
+			"foley": {
+				"whoosh": [
+					0.05,
+					5.11,
+					15.96,
+					21.66,
+					26.88
+				],
+				"tickRange": [
+					[
+						22.16,
+						24.06,
+						0.16
+					]
+				],
+				"click": [
+					17.11,
+					18.61
+				],
+				"pop": [
+					11.64,
+					18.96,
+					19.31,
+					19.66,
+					22.61,
+					23.06,
+					23.51
+				],
+				"chime": [
+					19.91,
+					24.06,
+					25.44
+				],
+				"impact": [
+					27.87
+				]
+			},
+			"riserAt": 27.0
+		},
+		"cutB": {
+			"dur": 30.0,
+			"segments": [
+				{
+					"scene": "week",
+					"from": 0,
+					"to": 5.51,
+					"p": {
+						"drop": [
+							0.15,
+							1.5
+						],
+						"done": [
+							[
+								0,
+								0
+							]
+						],
+						"counter": [
+							1.4,
+							5.51,
+							"total"
+						],
+						"chips": [],
+						"dim": 0.55,
+						"orbit": true,
+						"tin": 0.01
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 0,
+					"to": 5.21,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"10 meetings.",
+									"One week."
+								],
+								"from": 0.35,
+								"to": 2.64,
+								"accent": 1
+							},
+							{
+								"lines": [
+									"Watch {name} work",
+									"every one."
+								],
+								"from": 2.79,
+								"to": 5.11,
+								"accent": 1
+							}
+						]
+					}
+				},
+				{
+					"scene": "meeting",
+					"from": 5.01,
+					"to": 16.26,
+					"p": {
+						"speak": [
+							{
+								"who": "maya",
+								"from": 5.74,
+								"to": 7.34
+							},
+							{
+								"who": "priya",
+								"from": 7.69,
+								"to": 10.09
+							},
+							{
+								"who": "ruby",
+								"from": 10.54,
+								"to": 16.16
+							}
+						],
+						"evidenceAt": 11.64,
+						"ruby": [
+							10.54,
+							16.16
+						]
+					}
+				},
+				{
+					"scene": "action",
+					"from": 15.96,
+					"to": 21.96,
+					"p": {
+						"analyze": [
+							17.11,
+							18.31
+						],
+						"create": 18.61,
+						"tasks": [
+							18.96,
+							19.31,
+							19.66
+						],
+						"toast": 19.91,
+						"nextStep": 20.31,
+						"cursor": true
+					}
+				},
+				{
+					"scene": "week",
+					"from": 21.66,
+					"to": 27.15,
+					"p": {
+						"drop": [
+							21.66,
+							22.46
+						],
+						"done": [
+							[
+								0,
+								0
+							],
+							[
+								22.16,
+								0
+							],
+							[
+								24.06,
+								10
+							]
+						],
+						"chips": [
+							{
+								"at": 22.61,
+								"label": "Answer sourced",
+								"ev": 0
+							},
+							{
+								"at": 23.06,
+								"label": "3 tasks in your CRM",
+								"ev": 1
+							},
+							{
+								"at": 23.51,
+								"label": "Follow-up drafted",
+								"ev": 2
+							}
+						],
+						"counter": [
+							22.16,
+							27.0,
+							"n"
+						],
+						"tag": [
+							22.16,
+							27.0
+						],
+						"ff": [
+							22.16,
+							24.06
+						],
+						"fly": [
+							24.29,
+							25.44
+						],
+						"tilt": true
+					}
+				},
+				{
+					"scene": "summary",
+					"from": 24.29,
+					"to": 27.15,
+					"p": {
+						"open": 25.09
+					}
+				},
+				{
+					"scene": "end",
+					"from": 27.0,
+					"to": 30.0,
+					"p": {}
+				}
+			],
+			"vo": [
+				[
+					"VO-B1",
+					0.35
+				],
+				[
+					"VO-B2",
+					2.79
+				],
+				[
+					"MAYA",
+					5.74
+				],
+				[
+					"PRIYA",
+					7.69
+				],
+				[
+					"RUBY",
+					10.54
+				],
+				[
+					"VO-1",
+					16.96
+				],
+				[
+					"VO-P1",
+					22.06
+				],
+				[
+					"VO-P2",
+					24.44
+				],
+				[
+					"VO-END",
+					28.9
+				]
+			],
+			"foley": {
+				"whoosh": [
+					0.05,
+					5.01,
+					15.96,
+					21.66,
+					26.88
+				],
+				"tickRange": [
+					[
+						22.16,
+						24.06,
+						0.16
+					]
+				],
+				"click": [
+					17.11,
+					18.61
+				],
+				"pop": [
+					11.64,
+					18.96,
+					19.31,
+					19.66,
+					22.61,
+					23.06,
+					23.51
+				],
+				"chime": [
+					19.91,
+					24.06,
+					25.44
+				],
+				"impact": [
+					27.87
+				]
+			},
+			"riserAt": 27.0
+		},
+		"cutC": {
+			"dur": 30.0,
+			"segments": [
+				{
+					"scene": "meeting",
+					"from": 0,
+					"to": 16.26,
+					"p": {
+						"speak": [
+							{
+								"who": "priya",
+								"from": 7.69,
+								"to": 10.09
+							},
+							{
+								"who": "ruby",
+								"from": 10.54,
+								"to": 16.16
+							}
+						],
+						"evidenceAt": 11.64,
+						"ruby": [
+							10.54,
+							16.16
+						],
+						"bubble": {
+							"who": "maya",
+							"text": "Can you walk us through onboarding?",
+							"from": 0.5,
+							"to": 7.79
+						},
+						"dim": 0.5,
+						"dimUntil": 5.08,
+						"tin": 0.01
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 0,
+					"to": 5.08,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"Say “Hey {name}”",
+									"in your next meeting."
+								],
+								"from": 0.35,
+								"to": 3.43,
+								"accent": 1
+							},
+							{
+								"lines": [
+									"Watch what",
+									"happens."
+								],
+								"from": 3.58,
+								"to": 4.98,
+								"accent": 1
+							}
+						]
+					}
+				},
+				{
+					"scene": "action",
+					"from": 15.96,
+					"to": 21.96,
+					"p": {
+						"analyze": [
+							17.11,
+							18.31
+						],
+						"create": 18.61,
+						"tasks": [
+							18.96,
+							19.31,
+							19.66
+						],
+						"toast": 19.91,
+						"nextStep": 20.31,
+						"cursor": true
+					}
+				},
+				{
+					"scene": "week",
+					"from": 21.66,
+					"to": 27.15,
+					"p": {
+						"drop": [
+							21.66,
+							22.46
+						],
+						"done": [
+							[
+								0,
+								0
+							],
+							[
+								22.16,
+								0
+							],
+							[
+								24.06,
+								10
+							]
+						],
+						"chips": [
+							{
+								"at": 22.61,
+								"label": "Answer sourced",
+								"ev": 0
+							},
+							{
+								"at": 23.06,
+								"label": "3 tasks in your CRM",
+								"ev": 1
+							},
+							{
+								"at": 23.51,
+								"label": "Follow-up drafted",
+								"ev": 2
+							}
+						],
+						"counter": [
+							22.16,
+							27.0,
+							"n"
+						],
+						"tag": [
+							22.16,
+							27.0
+						],
+						"ff": [
+							22.16,
+							24.06
+						],
+						"fly": [
+							24.29,
+							25.44
+						],
+						"tilt": true
+					}
+				},
+				{
+					"scene": "summary",
+					"from": 24.29,
+					"to": 27.15,
+					"p": {
+						"open": 25.09
+					}
+				},
+				{
+					"scene": "end",
+					"from": 27.0,
+					"to": 30.0,
+					"p": {}
+				}
+			],
+			"vo": [
+				[
+					"VO-C1",
+					0.35
+				],
+				[
+					"VO-C2",
+					3.58
+				],
+				[
+					"PRIYA",
+					7.69
+				],
+				[
+					"RUBY",
+					10.54
+				],
+				[
+					"VO-1",
+					16.96
+				],
+				[
+					"VO-P1",
+					22.06
+				],
+				[
+					"VO-P2",
+					24.44
+				],
+				[
+					"VO-END",
+					28.9
+				]
+			],
+			"foley": {
+				"whoosh": [
+					0.05,
+					4.88,
+					15.96,
+					21.66,
+					26.88
+				],
+				"tickRange": [
+					[
+						22.16,
+						24.06,
+						0.16
+					]
+				],
+				"click": [
+					17.11,
+					18.61
+				],
+				"pop": [
+					11.64,
+					18.96,
+					19.31,
+					19.66,
+					22.61,
+					23.06,
+					23.51
+				],
+				"chime": [
+					19.91,
+					24.06,
+					25.44
+				],
+				"impact": [
+					27.87
+				]
+			},
+			"riserAt": 27.0
+		},
+		"bumper": {
+			"dur": 6.0,
+			"segments": [
+				{
+					"scene": "deal",
+					"from": 0,
+					"to": 2.3,
+					"p": {
+						"shudder": 1.0,
+						"tin": 0.01
+					}
+				},
+				{
+					"scene": "hook",
+					"from": 0,
+					"to": 2.2,
+					"p": {
+						"blocks": [
+							{
+								"lines": [
+									"Watch it move",
+									"a deal forward."
+								],
+								"from": 0.15,
+								"to": 2.1,
+								"accent": 1
+							}
+						]
+					}
+				},
+				{
+					"scene": "action",
+					"from": 2.0,
+					"to": 5.1,
+					"p": {
+						"create": 2.6,
+						"tasks": [
+							3.0,
+							3.3,
+							3.6
+						],
+						"toast": 3.8,
+						"nextStep": 4.1,
+						"cursor": true
+					}
+				},
+				{
+					"scene": "bump",
+					"from": 5.0,
+					"to": 6.0,
+					"p": {}
+				}
+			],
+			"vo": [
+				[
+					"VO-A2",
+					0.3
+				]
+			],
+			"foley": {
+				"whoosh": [
+					0.05,
+					2.0,
+					4.95
+				],
+				"click": [
+					2.55
+				],
+				"pop": [
+					3.0,
+					3.3,
+					3.6
+				],
+				"chime": [
+					3.85
+				],
+				"impact": [
+					5.05
+				]
+			}
+		}
+	}
+}

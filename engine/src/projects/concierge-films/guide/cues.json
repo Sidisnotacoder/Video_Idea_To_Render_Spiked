@@ -1,0 +1,433 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 136,
+	"sections": {
+		"hook": [
+			0,
+			8
+		],
+		"stage": [
+			8,
+			128
+		],
+		"end": [
+			128,
+			136
+		]
+	},
+	"hook": [
+		"You're mid-meeting.",
+		"And you can't find the setting."
+	],
+	"stage": {
+		"parts": {
+			"live": 0,
+			"objectives": 6.25,
+			"bridge": 35.05,
+			"autopilot": 37.55,
+			"rapid": 59.05,
+			"tag": 70.3
+		},
+		"lowerThird": {
+			"from": 0.8,
+			"to": 4.5,
+			"text": "Your Digital Colleagues are already in the meeting."
+		},
+		"click": 5.7,
+		"open": 6.3,
+		"camera": [
+			{
+				"t": 0,
+				"x": 650,
+				"y": 640,
+				"z": 1.5
+			},
+			{
+				"t": 1.4,
+				"x": 650,
+				"y": 660,
+				"z": 1.48
+			},
+			{
+				"t": 3.2,
+				"x": 1270,
+				"y": 430,
+				"z": 1.5
+			},
+			{
+				"t": 4.7,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 7,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 8.4,
+				"x": 1020,
+				"y": 560,
+				"z": 1.08
+			},
+			{
+				"t": 9.2,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 11.6,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 12.8,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 16.4,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 17.4,
+				"x": 900,
+				"y": 560,
+				"z": 1.16
+			},
+			{
+				"t": 28.6,
+				"x": 900,
+				"y": 560,
+				"z": 1.16
+			},
+			{
+				"t": 29.4,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 31.4,
+				"x": 640,
+				"y": 370,
+				"z": 1.5
+			},
+			{
+				"t": 32.2,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 38.9,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 40.5,
+				"x": 662,
+				"y": 430,
+				"z": 1.45
+			},
+			{
+				"t": 45.3,
+				"x": 662,
+				"y": 430,
+				"z": 1.45
+			},
+			{
+				"t": 45.9,
+				"x": 1180,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 49.1,
+				"x": 1180,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 49.7,
+				"x": 940,
+				"y": 360,
+				"z": 1.55
+			},
+			{
+				"t": 50.9,
+				"x": 960,
+				"y": 540,
+				"z": 1
+			},
+			{
+				"t": 57.4,
+				"x": 960,
+				"y": 540,
+				"z": 1
+			},
+			{
+				"t": 58.8,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			},
+			{
+				"t": 59.8,
+				"x": 1000,
+				"y": 360,
+				"z": 1.2
+			},
+			{
+				"t": 64.4,
+				"x": 1000,
+				"y": 360,
+				"z": 1.2
+			},
+			{
+				"t": 65.4,
+				"x": 800,
+				"y": 600,
+				"z": 1.2
+			},
+			{
+				"t": 69.6,
+				"x": 800,
+				"y": 600,
+				"z": 1.2
+			},
+			{
+				"t": 70.6,
+				"x": 960,
+				"y": 522,
+				"z": 0.93
+			}
+		]
+	},
+	"objectives": {
+		"question": "How do I see my meeting objectives?",
+		"ask": 6.9,
+		"voice": "concierge/ref2-voice.wav",
+		"voiceAt": 8.6,
+		"voiceFrom": 0,
+		"voiceLen": 24.3,
+		"avatar": {
+			"src": "concierge/ref2.mp4",
+			"from": 0,
+			"to": 24.3
+		},
+		"captions": [
+			{
+				"from": 0.3,
+				"to": 2.9,
+				"text": "Meeting objectives are your high-level business goals,"
+			},
+			{
+				"from": 2.9,
+				"to": 6.4,
+				"text": "like uncovering pain points or aligning on a budget,"
+			},
+			{
+				"from": 6.4,
+				"to": 8.7,
+				"text": "rather than just simple questions."
+			},
+			{
+				"from": 8.7,
+				"to": 12,
+				"text": "To set them up, go to the Digital Colleague tab,"
+			},
+			{
+				"from": 12,
+				"to": 15.9,
+				"text": "click Add Objective, and give it a label and a description."
+			},
+			{
+				"from": 16,
+				"to": 19.9,
+				"text": "You can have up to eight objectives per meeting to keep things focused."
+			},
+			{
+				"from": 20.6,
+				"to": 24.3,
+				"text": "Does that make sense, or would you like me to walk you through adding one?"
+			}
+		],
+		"steps": {
+			"chip": 0.2,
+			"sheet": 9.2,
+			"tab": 10.3,
+			"scroll": 12,
+			"goals": 13.8,
+			"close": 20.4,
+			"done": 21
+		},
+		"goals": [
+			{
+				"goal": "Confirm the pilot team",
+				"category": "Qualification",
+				"vars": [
+					"Team: Operations",
+					"Seats: 25"
+				]
+			},
+			{
+				"goal": "Agree the rollout date",
+				"category": "Timeline",
+				"vars": [
+					"Target: Q1"
+				]
+			},
+			{
+				"goal": "Book the security review",
+				"category": "Next step",
+				"vars": [
+					"Owner: Daniel"
+				]
+			}
+		]
+	},
+	"bridge": {
+		"from": 35.2,
+		"to": 37.4,
+		"text": "Questions coming faster than you can type?"
+	},
+	"autopilot": {
+		"question": "How do I use Autopilot?",
+		"ask": 37.7,
+		"voice": "concierge/ref1-voice.wav",
+		"voiceAt": 39.3,
+		"voiceFrom": 0,
+		"voiceLen": 17.8,
+		"avatar": {
+			"src": "concierge/ref1.mp4",
+			"from": 0,
+			"to": 17.8
+		},
+		"captions": [
+			{
+				"from": 0,
+				"to": 1.9,
+				"text": "To use Autopilot,"
+			},
+			{
+				"from": 1.9,
+				"to": 5.4,
+				"text": "first, connect your meeting and make sure the transcription is active."
+			},
+			{
+				"from": 5.9,
+				"to": 8.6,
+				"text": "Then, just select your target client profile"
+			},
+			{
+				"from": 8.6,
+				"to": 10.3,
+				"text": "and toggle Autopilot on."
+			},
+			{
+				"from": 10.4,
+				"to": 13.2,
+				"text": "From there, you can just have your meeting normally,"
+			},
+			{
+				"from": 13.3,
+				"to": 17.8,
+				"text": "and the system will automatically generate answer cards whenever it detects a question."
+			}
+		],
+		"steps": {
+			"connect": 2,
+			"dropdown": 7,
+			"pick": 8.3,
+			"toggle": 9.3,
+			"detect": 13.6,
+			"card": 14.6,
+			"done": 17.8
+		},
+		"card": {
+			"asked": "Maya asked",
+			"quote": "Does it sync with our CRM?",
+			"body": "Yes. SpikedAI syncs to your CRM automatically through the native integration, so contacts, notes and next steps land on the deal after every meeting.",
+			"sources": [
+				"Integrations Guide.pdf · p. 4",
+				"CRM Sync Setup.pdf"
+			]
+		}
+	},
+	"rapid": [
+		{
+			"at": 59.4,
+			"question": "How do I upload a presentation?",
+			"answer": "Open the Digital Colleague tab and upload it under Presentation: a PDF up to 55 pages, or an image. Your Colleague presents it in the meeting.",
+			"target": "presentation",
+			"place": "bottom"
+		},
+		{
+			"at": 65,
+			"question": "How do I practice this deal?",
+			"answer": "Open Deal Simulator in Features to rehearse the next conversation, or Proposal Agent to draft the proposal from this meeting.",
+			"target": "features",
+			"place": "top"
+		}
+	],
+	"tag": [
+		"Any feature. Just ask.",
+		"The Digital Concierge."
+	],
+	"foley": {
+		"whoosh": [
+			7.6,
+			120.08
+		],
+		"click": [
+			17.12
+		],
+		"open": [
+			18.1
+		],
+		"chime": [
+			55.36,
+			85.76
+		],
+		"tick": [
+			19.04,
+			68.32,
+			103.04,
+			112
+		],
+		"pop": [
+			94.24,
+			109.12
+		],
+		"impact": [
+			129.39
+		]
+	},
+	"duck": [
+		[
+			21.5,
+			60.88,
+			0.3
+		],
+		[
+			70.67,
+			99.68,
+			0.3
+		],
+		[
+			102.88,
+			119.98,
+			0.75
+		]
+	]
+}

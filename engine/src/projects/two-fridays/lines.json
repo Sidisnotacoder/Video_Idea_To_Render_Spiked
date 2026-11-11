@@ -1,0 +1,58 @@
+{
+	"voices": {
+		"narrator": {
+			"voice": "en-US-AndrewNeural",
+			"rate": "-26%"
+		},
+		"maya": {
+			"voice": "en-US-MichelleNeural",
+			"rate": "-16%"
+		},
+		"seller": {
+			"voice": "en-US-BrianNeural",
+			"rate": "-16%"
+		},
+		"colleague": {
+			"voice": "en-US-AvaNeural",
+			"rate": "-16%"
+		}
+	},
+	"lines": {
+		"W0": {
+			"voice": "narrator",
+			"text": "Q4 moves fast. And sometimes, one Friday can make all the difference.",
+			"cap": false,
+			"rate": "-10%"
+		},
+		"W1": {
+			"voice": "maya",
+			"text": "Can our reps sign in using Gmail?"
+		},
+		"W2": {
+			"voice": "seller",
+			"text": "That's a good question. Let me check with the technical team and get back to you."
+		},
+		"W4": {
+			"voice": "narrator",
+			"text": "Meet Ruby. Your SpikedAI Digital Colleague. Surfacing the right information, right when you need it, so you can keep the conversation moving.",
+			"cap": false,
+			"rate": "-10%"
+		},
+		"W5": {
+			"voice": "seller",
+			"text": "Yes. Reps sign in with their Google account. I'll send you the guide today."
+		},
+		"W6": {
+			"voice": "narrator",
+			"text": "Less waiting. More momentum. And a deal that keeps moving forward.",
+			"cap": false,
+			"rate": "-10%"
+		},
+		"W7": {
+			"voice": "narrator",
+			"text": "SpikedAI Digital Colleagues. For you.",
+			"cap": false,
+			"rate": "-10%"
+		}
+	}
+}

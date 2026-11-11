@@ -1,0 +1,35 @@
+{
+	"_about": "Single source for every voice. Ruby (the site chatbot / Digital Colleague) is Google Chirp3-HD 'Kore' at 0.95x, copied from the website's src/lib/server/tts/voice-config.js so films sound like the product. Chirp voices reject the `pitch` parameter outright (the whole request fails), so it is never sent. Campaign roles (narrator, maya, ...) are declared per project in lines.json for the edge-tts drafts; their ElevenLabs voices are set below.",
+
+	"ruby": {
+		"google": {
+			"languageCode": "en-US",
+			"name": "en-US-Chirp3-HD-Kore",
+			"ssmlGender": "FEMALE",
+			"speakingRate": 0.95,
+			"sampleRateHertz": 48000
+		}
+	},
+
+	"elevenlabs": {
+		"_about": "Used by `svf vo final`. Fill in voice_id for each role from your ElevenLabs voice library (the id is in the voice's settings, not its name). A role with an empty voice_id is skipped with a clear message; record it by hand into <campaign>/assets/voice-drop/ and run `svf vo import` instead. model defaults to ELEVENLABS_MODEL or eleven_multilingual_v2.",
+		"model": "eleven_multilingual_v2",
+		"defaults": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "speed": 1.0, "use_speaker_boost": true },
+		"roles": {
+			"narrator": { "voice_id": "", "note": "Calm, unhurried, warm. Campaign narrator." },
+			"maya": { "voice_id": "", "note": "The client on the call." },
+			"seller": { "voice_id": "", "note": "The account executive on the call." },
+			"colleague": { "voice_id": "", "note": "Ruby, the Digital Colleague, as heard in the call." }
+		}
+	},
+
+	"import": {
+		"_about": "Levels applied to every voice file that enters a project, whether it came from the API or the drop folder.",
+		"targetMeanDb": -23.0,
+		"maxGainDb": 12.0,
+		"limit": 0.89,
+		"sampleRate": 48000,
+		"fastWordsPerSecond": 3.6,
+		"slowWordsPerSecond": 1.5
+	}
+}

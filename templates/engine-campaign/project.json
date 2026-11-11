@@ -1,0 +1,27 @@
+{
+	"id": "{{id}}",
+	"type": "campaign",
+	"title": "{{title}}",
+	"workspace": "{{id}}",
+	"namespace": "{{namespace}}",
+	"timeline": "seconds",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [1920, 1080],
+	"compositions": {
+		"hero": { "id": "{{Id}}Hero", "name": "hero", "what": "The hero cut", "placement": "see 05-distribution/youtube-plan.md" }
+	},
+	"fileName": "{{prefix}}-{name}-16x9_{dir}",
+	"voice": { "draft": "edge-tts", "final": "elevenlabs", "drop": "assets/voice-drop" },
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": true,
+		"source": { "bannedExclude": [] }
+	},
+	"report": {
+		"draftNote": "the product moments are mock-ups until the real capture replaces them.",
+		"cannotJudge": ["Whether the product moments match the real product (03-creative/capture-plan.md)."]
+	},
+	"manifestNote": "The score is original, synthesised in-house by score.py: no samples, no third-party rights."
+}

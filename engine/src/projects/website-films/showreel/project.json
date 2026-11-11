@@ -1,0 +1,40 @@
+{
+	"id": "showreel",
+	"type": "film",
+	"title": "SpikedAI Showreel (30 s)",
+	"workspace": "films/showreel",
+	"namespace": "",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "Showreel",
+			"name": "showreel",
+			"what": "30 s showreel, 16:9",
+			"placement": "website hero, social"
+		},
+		"vertical": {
+			"id": "ShowreelVertical",
+			"name": "showreel-vertical",
+			"size": [
+				1080,
+				1920
+			],
+			"what": "30 s showreel, 9:16",
+			"placement": "social"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

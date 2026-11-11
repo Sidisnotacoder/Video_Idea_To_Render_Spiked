@@ -1,0 +1,49 @@
+{
+	"id": "concierge",
+	"type": "film",
+	"title": "Digital Concierge",
+	"workspace": "films/concierge",
+	"namespace": "concierge",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "DigitalConcierge",
+			"name": "digital-concierge",
+			"what": "53 s Concierge film built on recorded product footage",
+			"placement": "website"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": {
+		"trim": "sources",
+		"derive": [
+			{
+				"from": "concierge/ref2.mp4",
+				"filter": "voice",
+				"to": "concierge/ref2-voice.wav"
+			},
+			{
+				"from": "concierge/ref1.mp4",
+				"filter": "soft",
+				"to": "concierge/ref1-soft.wav"
+			},
+			{
+				"from": "concierge/ref2.mp4",
+				"filter": "soft",
+				"to": "concierge/ref2-soft.wav"
+			}
+		]
+	},
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

@@ -1,0 +1,23 @@
+{
+	"voices": {
+		"narrator": { "voice": "en-US-AndrewNeural", "rate": "-26%" },
+		"maya": { "voice": "en-US-MichelleNeural", "rate": "-16%" },
+		"priya": { "voice": "en-US-AriaNeural", "rate": "-16%" },
+		"ruby": { "voice": "en-US-AvaNeural", "rate": "-16%" }
+	},
+	"lines": {
+		"VO-A1": { "voice": "narrator", "text": "Everyone's seen AI answer a question.", "cap": false },
+		"VO-A2": { "voice": "narrator", "text": "Watch it move a deal forward.", "cap": false },
+		"VO-B1": { "voice": "narrator", "text": "Ten meetings. One week.", "cap": false },
+		"VO-B2": { "voice": "narrator", "text": "Watch {name} work every one.", "cap": false },
+		"VO-C1": { "voice": "narrator", "text": "Say, Hey {name}, in your next meeting.", "cap": false },
+		"VO-C2": { "voice": "narrator", "text": "Watch what happens.", "cap": false },
+		"MAYA": { "voice": "maya", "text": "Can you walk us through onboarding?" },
+		"PRIYA": { "voice": "priya", "text": "Hey {name}, what does onboarding look like?" },
+		"RUBY": { "voice": "ruby", "text": "Three steps: connect your tools, add your documents, and run your first meeting." },
+		"VO-1": { "voice": "narrator", "text": "One click, and the next steps are in your CRM." },
+		"VO-P1": { "voice": "narrator", "text": "Then do it again. All week.", "cap": false },
+		"VO-P2": { "voice": "narrator", "text": "One summary across every meeting.", "cap": false },
+		"VO-END": { "voice": "narrator", "text": "Watch {name} work.", "cap": false }
+	}
+}

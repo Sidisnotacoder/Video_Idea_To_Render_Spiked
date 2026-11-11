@@ -1,0 +1,92 @@
+{
+	"id": "two-fridays",
+	"type": "campaign",
+	"title": "Q4 Two Fridays",
+	"workspace": "q4-two-fridays",
+	"namespace": "fridays",
+	"timeline": "seconds",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"hero": {
+			"id": "FridaysHero",
+			"name": "hero",
+			"what": "The 30 s story (runs longer at natural voice pace): the same call side by side, without and with SpikedAI, Ruby surfacing the answer, Friday outcome, demo CTA",
+			"placement": "YouTube in-stream, landing page, remarketing"
+		},
+		"cutH1": {
+			"id": "FridaysCutH1",
+			"name": "cut-h1",
+			"what": "Hook cut H1 of the hero (see 06-production/render-specs.md)",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"cutH2": {
+			"id": "FridaysCutH2",
+			"name": "cut-h2",
+			"what": "Hook cut H2 of the hero (see 06-production/render-specs.md)",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"cutH3": {
+			"id": "FridaysCutH3",
+			"name": "cut-h3",
+			"what": "Hook cut H3 of the hero (see 06-production/render-specs.md)",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"bumper": {
+			"id": "FridaysBumper",
+			"name": "bumper",
+			"what": "The short bumper (see 06-production/render-specs.md)",
+			"placement": "see 05-distribution/youtube-plan.md"
+		}
+	},
+	"fileName": "fridays-{name}-16x9_{dir}",
+	"voice": {
+		"draft": "edge-tts",
+		"final": "elevenlabs",
+		"drop": "assets/voice-drop"
+	},
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": true,
+		"source": {
+			"_about": "Source scans run on this project's own folder. restrictedTerm: Ruby may be named only in the title, end and split scenes (the product persona is introduced there). bannedExclude: older split-scene versions kept for reference. fontScan: files where nothing under onScreen.minFontPx is allowed. scenarioTag: every scenario scene must carry the 'Illustrative scenario' label (the ScenarioTag component).",
+			"restrictedTerm": {
+				"term": "Ruby",
+				"allowedIn": [
+					"TitleCard.jsx",
+					"EndCards.jsx",
+					"SplitScene.jsx",
+					"SplitSceneV4.jsx",
+					"SplitSceneV5.jsx"
+				]
+			},
+			"bannedExclude": [
+				"SplitSceneV4.jsx",
+				"SplitSceneV5.jsx"
+			],
+			"fontScan": [
+				"scenes/SplitScene.jsx"
+			],
+			"scenarioTag": {
+				"glob": "scenes/*Scene.jsx",
+				"except": [
+					"RewindScene.jsx"
+				],
+				"marker": "ScenarioTag"
+			}
+		}
+	},
+	"report": {
+		"draftNote": "the product moments are rebuilt mock-ups (no real capture yet). Do not upload to YouTube until the real product capture replaces the mock-ups.",
+		"cannotJudge": [
+			"Whether the product moments match the real product: the spoken answer, the shared slide, the sourced \"VERIFIED\" answer, the \"Meeting Questions\" panel and the meeting summary are rebuilt mock-ups until the capture (03-creative/capture-plan.md).",
+			"Gate 0: that the Digital Colleague shown is configured and licensed as Ruby."
+		]
+	},
+	"manifestNote": "The product moments are illustrative mock-ups until the real capture replaces them (03-creative/capture-plan.md). The score is original, synthesised in-house by score.py: no samples, no third-party rights, nothing to license or attribute."
+}

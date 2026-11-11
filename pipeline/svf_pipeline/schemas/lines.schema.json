@@ -1,0 +1,39 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "svf/lines.schema.json",
+	"title": "lines.json",
+	"description": "Every spoken line of a campaign. Key order of `lines` is the script order. See docs/04-data-formats.md.",
+	"type": "object",
+	"required": ["voices", "lines"],
+	"properties": {
+		"voices": {
+			"type": "object",
+			"minProperties": 1,
+			"additionalProperties": {
+				"type": "object",
+				"required": ["voice", "rate"],
+				"properties": {
+					"voice": { "type": "string", "pattern": "^[a-z]{2}-[A-Z]{2}-.+Neural$" },
+					"rate": { "type": "string", "pattern": "^[+-]\\d+%$" }
+				},
+				"additionalProperties": false
+			}
+		},
+		"lines": {
+			"type": "object",
+			"minProperties": 1,
+			"additionalProperties": {
+				"type": "object",
+				"required": ["voice", "text"],
+				"properties": {
+					"voice": { "type": "string" },
+					"text": { "type": "string", "minLength": 1 },
+					"cap": { "const": false },
+					"rate": { "type": "string", "pattern": "^[+-]\\d+%$" }
+				},
+				"additionalProperties": false
+			}
+		}
+	},
+	"additionalProperties": false
+}

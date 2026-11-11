@@ -1,0 +1,38 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 78,
+	"sections": {
+		"cold": [0, 4],
+		"hook": [4, 10],
+		"plans": [10, 33],
+		"credits": [33, 44],
+		"roi": [44, 53],
+		"included": [53, 59],
+		"checkout": [59, 71],
+		"end": [71, 78]
+	},
+	"vo": [
+		{ "id": "01", "beat": 2.0, "text": "SpikedAI pricing is simple: one product, every capability." },
+		{ "id": "02", "beat": 10.3, "text": "Start at twenty dollars a month. For teams, Business Pro is fifty-five a seat." },
+		{ "id": "03", "beat": 19.2, "text": "Pay annually and save twenty percent." },
+		{ "id": "04", "beat": 25.0, "text": "And on Business Pro, every credit goes eighteen percent further." },
+		{ "id": "05", "beat": 33.3, "text": "Credits cover everything it does. Running low? Top up from five dollars, with no overages." },
+		{ "id": "06", "beat": 44.3, "text": "Our ROI model puts it at about twenty-nine hours back per rep, every month." },
+		{ "id": "07", "beat": 53.3, "text": "Every capability comes with every plan." },
+		{ "id": "08", "beat": 59.3, "text": "Check out with Stripe or Link in a click, or buy through Google Cloud Marketplace." },
+		{ "id": "09", "beat": 71.2, "text": "SpikedAI. Your Digital Teammates." }
+	],
+	"foley": {
+		"blips": [[0, 1.75]],
+		"impact": [4, 10, 33, 44, 53, 59, 71],
+		"chime": [2, 71.5],
+		"whoosh": [3.5, 9.5, 24.6, 32.5, 43.5, 52.5, 58.5, 70.5],
+		"click": [14.5, 19.5, 38.7, 46.0, 62.6],
+		"spark": [14.5, 19.5, 38.7, 62.6],
+		"pop": [11, 11.25, 11.5, 15.0, 19.9, 25.6, 39.3, 63.7],
+		"count": [[19.6, 20.6], [38.8, 39.6], [46.2, 47.8]],
+		"burst": [[53, 59]],
+		"final": [77.5]
+	}
+}

@@ -1,0 +1,39 @@
+{
+	"id": "story",
+	"type": "film",
+	"title": "Pricing story",
+	"workspace": "films/story",
+	"namespace": "story",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"named": {
+			"id": "PricingStory",
+			"name": "pricing-story-named",
+			"what": "60 s pricing story, competitors named (sourced, checked 2026-10-13)",
+			"placement": "sales, pricing page"
+		},
+		"unnamed": {
+			"id": "PricingStoryUnnamed",
+			"name": "pricing-story-unnamed",
+			"what": "60 s pricing story, categories instead of names",
+			"placement": "public/social"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": {
+		"draft": "google",
+		"final": "google"
+	},
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

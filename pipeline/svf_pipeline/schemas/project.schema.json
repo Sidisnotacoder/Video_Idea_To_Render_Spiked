@@ -1,0 +1,91 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "svf/project.schema.json",
+	"title": "project.json",
+	"description": "One runnable video project (a campaign or a film). See docs/04-data-formats.md.",
+	"type": "object",
+	"required": ["id", "type", "title", "workspace", "namespace", "timeline", "fps", "deliverFps", "size", "compositions", "fileName"],
+	"properties": {
+		"id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+		"type": { "enum": ["campaign", "film"] },
+		"title": { "type": "string", "minLength": 1 },
+		"workspace": { "type": "string", "minLength": 1, "description": "Folder under $SVF_WORKSPACE (films: films/<id>)" },
+		"namespace": { "type": "string", "description": "Folder under engine/public for generated files; empty string = the public root" },
+		"timeline": { "enum": ["seconds", "beats"] },
+		"fps": { "const": 60 },
+		"deliverFps": { "type": "integer", "minimum": 1 },
+		"size": { "$ref": "#/$defs/size" },
+		"compositions": {
+			"type": "object",
+			"minProperties": 1,
+			"additionalProperties": {
+				"type": "object",
+				"required": ["id", "name"],
+				"properties": {
+					"id": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9]*$" },
+					"name": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*$" },
+					"what": { "type": "string" },
+					"placement": { "type": "string" },
+					"size": { "$ref": "#/$defs/size" },
+					"kind": { "enum": ["alpha"] }
+				},
+				"additionalProperties": false
+			}
+		},
+		"fileName": { "type": "string", "pattern": "\\{name\\}.*\\{dir\\}|\\{dir\\}.*\\{name\\}" },
+		"voice": {
+			"oneOf": [
+				{ "type": "null" },
+				{
+					"type": "object",
+					"properties": {
+						"draft": { "enum": ["edge-tts", "google", null] },
+						"final": { "enum": ["elevenlabs", "google", null] },
+						"drop": { "type": "string" }
+					},
+					"additionalProperties": false
+				}
+			]
+		},
+		"score": { "type": ["string", "null"] },
+		"footage": {
+			"oneOf": [
+				{ "type": "array", "maxItems": 0 },
+				{
+					"type": "object",
+					"properties": {
+						"trim": { "type": "string" },
+						"derive": {
+							"type": "array",
+							"items": {
+								"type": "object",
+								"required": ["from", "filter", "to"],
+								"properties": { "from": { "type": "string" }, "filter": { "enum": ["voice", "soft"] }, "to": { "type": "string" } },
+								"additionalProperties": false
+							}
+						}
+					},
+					"additionalProperties": false
+				}
+			]
+		},
+		"qa": {
+			"type": "object",
+			"properties": {
+				"whisper": { "type": "boolean" },
+				"source": { "type": "object" }
+			},
+			"additionalProperties": false
+		},
+		"report": {
+			"type": "object",
+			"properties": { "draftNote": { "type": "string" }, "cannotJudge": { "type": "array", "items": { "type": "string" } } },
+			"additionalProperties": false
+		},
+		"manifestNote": { "type": "string" }
+	},
+	"additionalProperties": false,
+	"$defs": {
+		"size": { "type": "array", "items": { "type": "integer", "minimum": 16 }, "minItems": 2, "maxItems": 2 }
+	}
+}

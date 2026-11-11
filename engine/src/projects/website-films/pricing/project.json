@@ -1,0 +1,33 @@
+{
+	"id": "pricing",
+	"type": "film",
+	"title": "Pricing film (3D studio)",
+	"workspace": "films/pricing",
+	"namespace": "pricing",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "Pricing",
+			"name": "pricing",
+			"what": "44 s pricing film with the 3D studio scene",
+			"placement": "pricing page"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": {
+		"draft": "google",
+		"final": "google"
+	},
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

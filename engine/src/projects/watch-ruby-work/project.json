@@ -1,0 +1,55 @@
+{
+	"id": "watch-ruby-work",
+	"type": "campaign",
+	"title": "Watch Ruby Work (superseded by Q4 Two Fridays)",
+	"workspace": "watch-ruby-work",
+	"namespace": "ads",
+	"timeline": "seconds",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"cutA": {
+			"id": "AdCutA",
+			"name": "hookA",
+			"what": "30 s hook cut A",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"cutB": {
+			"id": "AdCutB",
+			"name": "hookB",
+			"what": "30 s hook cut B",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"cutC": {
+			"id": "AdCutC",
+			"name": "hookC",
+			"what": "30 s hook cut C",
+			"placement": "see 05-distribution/test-matrix.md"
+		},
+		"bumper": {
+			"id": "AdBumper",
+			"name": "bumper",
+			"what": "6 s bumper",
+			"placement": "see 05-distribution/youtube-plan.md"
+		}
+	},
+	"fileName": "ruby-{name}-16x9_{dir}",
+	"voice": {
+		"draft": "edge-tts",
+		"final": "elevenlabs",
+		"drop": "assets/voice-drop"
+	},
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": true,
+		"source": {
+			"bannedExclude": []
+		}
+	},
+	"manifestNote": "Superseded by Q4 Two Fridays. Gate 0: Ruby must be real and licensed before launch."
+}
