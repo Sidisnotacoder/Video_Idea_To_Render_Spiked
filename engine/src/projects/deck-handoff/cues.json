@@ -1,0 +1,82 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 64,
+	"sections": { "hook": [0, 8], "card1": [8, 12], "stage": [12, 56], "card2": [24, 28], "card3": [40, 44], "end": [56, 64] },
+	"cards": {
+		"hook": { "lines": ["Got the PPT late?", "Why not let your colleagues handle it."], "at": [0.15, 2.5] },
+		"card1": { "eyebrow": "01", "lines": ["Upload it."], "at": [0.1] },
+		"card2": { "eyebrow": "02", "lines": ["Prepare your Colleague."], "at": [0.1] },
+		"card3": { "eyebrow": "03", "lines": ["Send it in."], "at": [0.1] },
+		"end": { "lines": ["Late deck?", "Handled."], "at": [0.1, 0.55], "shrink": 2.0, "sting": 1.7 }
+	},
+	"deck": { "file": "Q4-Review.pdf", "size": "8.4 MB" },
+	"stage": {
+		"camera": [
+			{ "t": 0.0, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 0.45, "x": 1000, "y": 300, "z": 1.25 },
+			{ "t": 0.8, "x": 1000, "y": 300, "z": 1.25 },
+			{ "t": 1.3, "x": 3080, "y": 420, "z": 1.3 },
+			{ "t": 2.2, "x": 3080, "y": 400, "z": 1.45 },
+			{ "t": 5.2, "x": 3080, "y": 430, "z": 1.5 },
+			{ "t": 7.0, "x": 3080, "y": 450, "z": 1.7 },
+			{ "t": 9.9, "x": 3080, "y": 560, "z": 1.5 },
+			{ "t": 11.3, "x": 3080, "y": 560, "z": 1.5 },
+			{ "t": 12.3, "x": 3080, "y": 860, "z": 1.45 },
+			{ "t": 15.7, "x": 3080, "y": 850, "z": 1.45 },
+			{ "t": 16.5, "x": 3420, "y": 300, "z": 1.5 },
+			{ "t": 17.4, "x": 3420, "y": 300, "z": 1.55 },
+			{ "t": 20.0, "x": 3080, "y": 450, "z": 1.3 },
+			{ "t": 20.6, "x": 330, "y": 230, "z": 1.9 },
+			{ "t": 24.4, "x": 330, "y": 250, "z": 1.9 },
+			{ "t": 25.2, "x": 1046, "y": 120, "z": 2.0 },
+			{ "t": 26.2, "x": 1046, "y": 130, "z": 2.0 },
+			{ "t": 27.3, "x": 960, "y": 522, "z": 1.0 }
+		],
+		"upload": {
+			"pillClick": 0.65,
+			"uploadClick": 2.1,
+			"fly": [2.2, 2.85],
+			"progress": [2.9, 4.2],
+			"processing": 4.2,
+			"ready": 5.0,
+			"toast": [4.3, 6.9],
+			"selectClick": 5.7,
+			"gettingReady": 5.75,
+			"selected": 6.45
+		},
+		"prime": {
+			"walkClick": 10.9,
+			"textClick": 12.55,
+			"type": [12.7, 14.5],
+			"text": "Walk the board through Q4 and agree next quarter's targets.",
+			"refineClick": 14.8,
+			"generating": [14.85, 15.35],
+			"objectives": [15.4, 15.6, 15.8],
+			"list": ["Present the Q4 review, slide by slide", "Take questions on each section", "Agree next quarter's targets"],
+			"saveClick": 16.9
+		},
+		"join": {
+			"linkClick": 20.75,
+			"type": [20.85, 21.7],
+			"url": "meet.google.com/qkr-dwpb-nza",
+			"snap": 21.75,
+			"connect": 22.3,
+			"live": 23.05,
+			"summon": 24.15,
+			"sharing": 25.55
+		}
+	},
+	"vo": [],
+	"foley": {
+		"stage": {
+			"click": [0.65, 2.1, 5.7, 10.9, 12.55, 14.8, 16.9, 20.75, 22.3, 24.15],
+			"whoosh": [0.85, 20.05],
+			"pop": [2.85, 4.35, 15.4, 15.6, 15.8, 6.45],
+			"tick": [5.0, 23.05],
+			"chime": [25.55]
+		},
+		"whooshBeats": [7.6, 11.6, 27.6, 43.6, 55.6],
+		"impactBeat": [61.5]
+	}
+}

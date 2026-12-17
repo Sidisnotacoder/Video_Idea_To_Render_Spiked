@@ -1,0 +1,45 @@
+{
+	"id": "time-machine-dashboard",
+	"type": "film",
+	"title": "Time Machine dashboard clips",
+	"workspace": "films/time-machine-dashboard",
+	"namespace": "time-machine-dashboard",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"engineer": {
+			"id": "TMDashEngineer",
+			"name": "tm-dash-engineer",
+			"what": "20 s silent clip: engineering design review, live transcript + Ruby surfaces Rev A context",
+			"placement": "Time Machine campaign, Scene 4"
+		},
+		"sales": {
+			"id": "TMDashSales",
+			"name": "tm-dash-sales",
+			"what": "20 s silent clip: renewal call, client question + Ruby recalls the March agreement",
+			"placement": "Time Machine campaign, Scene 4"
+		},
+		"exec": {
+			"id": "TMDashExec",
+			"name": "tm-dash-exec",
+			"what": "20 s silent clip: go/no-go meeting, Ruby surfaces the earlier launch review",
+			"placement": "Time Machine campaign, Scenes 4-5"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": null,
+	"footage": [],
+	"qa": {
+		"whisper": false,
+		"source": {
+			"bannedExclude": []
+		}
+	},
+	"manifestNote": "Silent raw clips. Animated re-creation of the dashboard UI (core/kit/Dashboard.jsx), not a screen recording. Illustrative scenario data."
+}

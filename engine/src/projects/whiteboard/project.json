@@ -1,0 +1,44 @@
+{
+	"id": "whiteboard",
+	"type": "film",
+	"title": "Ask for the whiteboard",
+	"workspace": "films/whiteboard",
+	"namespace": "whiteboard",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"main": {
+			"id": "Whiteboard",
+			"name": "whiteboard",
+			"what": "Ask for the whiteboard",
+			"placement": "website"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false,
+		"source": {
+			"_about": "fontScan: screen-space files where nothing under 30 px is allowed (the whiteboard cards in wb/ are drawn at share size and scaled, so they are checked by eye on stills). scenarioTag: every *Scene.jsx carries the Illustrative scenario label.",
+			"bannedExclude": [],
+			"fontScan": [
+				"CallWindow.jsx",
+				"CollageScene.jsx",
+				"ScenarioTag.jsx"
+			],
+			"scenarioTag": {
+				"glob": "*Scene.jsx",
+				"except": [],
+				"marker": "ScenarioTag"
+			}
+		}
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights. Product UI is an animated re-creation (dashboard kit + whiteboard renderer styles); illustrative scenario data."
+}

@@ -1,0 +1,8 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 32,
+	"sections": { "clip": [0, 32] },
+	"vo": [],
+	"foley": {}
+}

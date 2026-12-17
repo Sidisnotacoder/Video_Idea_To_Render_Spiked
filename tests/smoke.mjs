@@ -13,6 +13,8 @@ const quick = process.argv.includes('--quick');
 const ws = mkdtempSync(path.join(os.tmpdir(), 'svf-smoke-ws-'));
 const registry = path.join(REPO, 'engine', 'src', 'projects', 'registry.js');
 const backup = readFileSync(registry, 'utf8');
+const gitignore = path.join(REPO, '.gitignore');
+const ignoreBackup = readFileSync(gitignore, 'utf8');
 const id = `smoke-${Date.now().toString(36)}`;
 const env = { ...process.env, SVF_WORKSPACE: ws };
 
@@ -29,7 +31,7 @@ try {
 	});
 	step('list shows every shipped project', () => {
 		const r = svf('list');
-		for (const p of ['two-fridays', 'watch-ruby-work', 'showreel', 'pricing', 'demo', 'story', 'concierge', 'guide', 'join', 'logo']) assert.match(r.out, new RegExp(`^${p}\\s`, 'm'), p);
+		for (const p of ['two-fridays', 'watch-ruby-work', 'showreel', 'pricing', 'demo', 'story', 'concierge', 'guide', 'join', 'logo', 'deck-handoff', 'whiteboard', 'last-minute-prep', 'time-machine-dashboard']) assert.match(r.out, new RegExp(`^${p}\\s`, 'm'), p);
 	});
 	step('unknown command fails clearly', () => { const r = svf('frobnicate'); assert.notEqual(r.status, 0); assert.match(r.out, /unknown command/); });
 	step('render refuses without --dir', () => { const r = svf('render', 'two-fridays'); assert.notEqual(r.status, 0); assert.match(r.out, /--dir is required/); });
@@ -53,6 +55,7 @@ try {
 		assert.ok(existsSync(path.join(ws, id, '01-strategy', 'claims-truth-table.md')), 'workspace pack');
 		assert.ok(existsSync(path.join(REPO, 'engine', 'src', 'projects', id, 'project.json')), 'engine source');
 		assert.match(readFileSync(registry, 'utf8'), new RegExp(`'${id}'`), 'registry');
+		assert.ok(readFileSync(gitignore, 'utf8').split('\n').includes(`engine/public/${id}/`), 'gitignore');
 		assert.match(svf('list').out, new RegExp(`^${id}\\s`, 'm'));
 	});
 	step('new refuses a duplicate id', () => { const r = svf('new', 'campaign', id); assert.notEqual(r.status, 0); assert.match(r.out, /already exists/); });
@@ -77,6 +80,7 @@ try {
 	process.exitCode = 1;
 } finally {
 	writeFileSync(registry, backup);                                                            // restore the registry exactly
+	writeFileSync(gitignore, ignoreBackup);                                                      // and the ignore rules
 	rmSync(path.join(REPO, 'engine', 'src', 'projects', id), { recursive: true, force: true }); // remove the scaffold
 	rmSync(path.join(REPO, 'engine', 'public', id), { recursive: true, force: true });
 	rmSync(ws, { recursive: true, force: true });

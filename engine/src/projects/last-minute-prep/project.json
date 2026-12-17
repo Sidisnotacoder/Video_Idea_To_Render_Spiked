@@ -1,0 +1,54 @@
+{
+	"id": "last-minute-prep",
+	"type": "film",
+	"title": "Last-minute prep",
+	"workspace": "films/last-minute-prep",
+	"namespace": "last-minute-prep",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [
+		1920,
+		1080
+	],
+	"compositions": {
+		"a": {
+			"id": "LastMinutePrepA",
+			"name": "last-minute-prep-a",
+			"what": "Last-minute prep, version A (names the delivery service)",
+			"placement": "internal review"
+		},
+		"b": {
+			"id": "LastMinutePrepB",
+			"name": "last-minute-prep-b",
+			"what": "Last-minute prep, version B (unbranded analogy)",
+			"placement": "website / social"
+		}
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": {
+		"whisper": false,
+		"source": {
+			"_about": "fontScan: screen-space files where nothing under 30 px is allowed (CallScene draws the window-scale dashboard kit, checked by eye on stills). scenarioTag: every *Scene.jsx carries the Illustrative scenario label.",
+			"bannedExclude": [],
+			"fontScan": [
+				"kit.jsx",
+				"CountdownScene.jsx",
+				"ResearchScene.jsx",
+				"PrimeScene.jsx",
+				"RehearseScene.jsx",
+				"CallScene.jsx",
+				"ScenarioTag.jsx"
+			],
+			"scenarioTag": {
+				"glob": "*Scene.jsx",
+				"except": [],
+				"marker": "ScenarioTag"
+			}
+		}
+	},
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights. Product UI is an animated re-creation from production source; illustrative scenario data. Version A names a third-party service in on-screen text (requester's framing); needs sign-off before external use."
+}

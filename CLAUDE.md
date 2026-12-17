@@ -49,7 +49,7 @@ legacy-reference/   frozen copy of the original scripts (see its README); not us
 $SVF_WORKSPACE/     OUTSIDE git: <campaign>/ numbered packs, films/<id>/, renders. Set in .env
 ```
 Projects (`node cli/svf.mjs list`): campaigns `two-fridays` (current), `watch-ruby-work` (superseded); films `showreel`, `pricing`, `demo`,
-`story`, `concierge`, `guide`, `join`, `logo`.
+`story`, `concierge`, `guide`, `join`, `logo`, `deck-handoff`, `whiteboard`, `last-minute-prep`, `time-machine-dashboard`.
 
 ## The workflow in one screen (details: `docs/03-workflow.md`)
 ```

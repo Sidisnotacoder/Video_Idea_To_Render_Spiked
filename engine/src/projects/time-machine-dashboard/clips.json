@@ -1,0 +1,177 @@
+{
+	"engineer": {
+		"user": "Sam Ortiz",
+		"presentation": "Test Chip Rev B.pdf",
+		"card": {
+			"at": 6.2,
+			"asked": "Lena asked · just now",
+			"quote": "Did we hit this on Rev A as well?",
+			"body": "Yes. In the March design review, Rev A showed the same hold violations at the low-voltage corner. The team traced them to clock skew on the SRAM read path and added delay cells, which closed timing in two days.",
+			"sources": ["Rev A Design Review · March.pdf", "SRAM Timing Notes.docx"]
+		},
+		"camera": [
+			{ "t": 0, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 1.2, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 3.4, "x": 520, "y": 560, "z": 1.55 },
+			{ "t": 5.6, "x": 560, "y": 520, "z": 1.55 },
+			{ "t": 7.2, "x": 900, "y": 470, "z": 1.4 },
+			{ "t": 12.5, "x": 900, "y": 470, "z": 1.45 },
+			{ "t": 14.5, "x": 960, "y": 522, "z": 1.12 },
+			{ "t": 20, "x": 960, "y": 522, "z": 1.08 }
+		],
+		"meeting": {
+			"title": "Design Review · Test chip Rev B",
+			"link": "Meeting link · connected",
+			"startClock": 1134,
+			"asker": "Lena",
+			"influenceNote": "The team is aligned on the timing fix. The tapeout date is the open item.",
+			"people": {
+				"Sam": { "role": "Program Lead", "hue": 350 },
+				"Arjun": { "role": "Design", "hue": 210 },
+				"Lena": { "role": "Verification", "hue": 150 }
+			},
+			"lines": [
+				{ "at": -16, "who": "Lena", "text": "Rev B timing is closed on every corner except the SRAM macro." },
+				{ "at": -9, "who": "Arjun", "text": "Same macro that gave us trouble last tapeout." },
+				{ "at": -3.5, "who": "Sam", "text": "Then let's not repeat that this time." },
+				{ "at": 0.8, "who": "Arjun", "text": "We're seeing hold violations at the low-voltage corner." },
+				{ "at": 4.4, "who": "Lena", "text": "Did we hit this on Rev A as well?" },
+				{ "at": 12.2, "who": "Sam", "text": "Good, so we know the fix. Let's apply it and rerun signoff." },
+				{ "at": 16.4, "who": "Arjun", "text": "I'll add the delay cells tonight." }
+			],
+			"keywords": [
+				{ "at": -12, "text": "SRAM macro" },
+				{ "at": -8, "text": "tapeout" },
+				{ "at": 2.2, "text": "hold violations" },
+				{ "at": 3.0, "text": "low-voltage corner" },
+				{ "at": 5.2, "text": "Rev A" },
+				{ "at": 13.4, "text": "signoff" }
+			],
+			"userForecast": [
+				{ "at": -6, "text": "Should we pull the Rev A timing notes?" },
+				{ "at": 13.8, "text": "When can signoff be rerun?" }
+			],
+			"clientForecast": [
+				{ "at": -3, "text": "Can we still hold the tapeout date?" },
+				{ "at": 4.6, "text": "Did we hit this on Rev A as well?" }
+			],
+			"influence": [[0, 6.2], [8, 7.1], [16, 7.6], [20, 7.8]]
+		}
+	},
+	"sales": {
+		"user": "Priya Raman",
+		"presentation": "Pilot Results.pdf",
+		"card": {
+			"at": 7.6,
+			"asked": "Maya asked · just now",
+			"quote": "What exactly did we agree on in March?",
+			"body": "On the March 12 call, the team agreed to a volume discount for 200+ seats on an annual plan, valid through Q4. Maya also asked for onboarding help, and two training sessions were added to the proposal.",
+			"sources": ["Call notes · Mar 12", "Proposal v2.pdf"]
+		},
+		"camera": [
+			{ "t": 0, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 1.5, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 4.0, "x": 640, "y": 520, "z": 1.35 },
+			{ "t": 6.8, "x": 700, "y": 500, "z": 1.35 },
+			{ "t": 8.6, "x": 780, "y": 470, "z": 1.5 },
+			{ "t": 14.0, "x": 780, "y": 480, "z": 1.55 },
+			{ "t": 16.0, "x": 960, "y": 522, "z": 1.15 },
+			{ "t": 20, "x": 960, "y": 522, "z": 1.1 }
+		],
+		"meeting": {
+			"title": "Renewal call · Pilot review",
+			"link": "Meeting link · connected",
+			"startClock": 642,
+			"asker": "Maya",
+			"influenceNote": "Maya is positive on the pilot. Pricing terms are the open item before the CFO review.",
+			"people": {
+				"Priya": { "role": "Account Exec", "hue": 350 },
+				"Daniel": { "role": "Solutions", "hue": 210 },
+				"Maya": { "role": "Client", "hue": 150 }
+			},
+			"lines": [
+				{ "at": -15, "who": "Priya", "text": "Thanks for joining again, Maya." },
+				{ "at": -9, "who": "Maya", "text": "Of course. We shared the pilot results with our CFO." },
+				{ "at": -3, "who": "Daniel", "text": "Great. How did the team take it?" },
+				{ "at": 1.0, "who": "Maya", "text": "They liked it. Now they're asking about pricing." },
+				{ "at": 5.2, "who": "Maya", "text": "What exactly did we agree on in March?" },
+				{ "at": 13.0, "who": "Priya", "text": "Right, and that offer still stands through Q4." },
+				{ "at": 16.6, "who": "Maya", "text": "Perfect. I'll take that to our CFO this week." }
+			],
+			"keywords": [
+				{ "at": -8, "text": "pilot results" },
+				{ "at": 2.4, "text": "pricing" },
+				{ "at": 6.0, "text": "March agreement" },
+				{ "at": 13.8, "text": "Q4" },
+				{ "at": 17.4, "text": "CFO review" }
+			],
+			"userForecast": [
+				{ "at": -5, "text": "Should we share the pilot summary?" },
+				{ "at": 14.2, "text": "Offer to join the CFO review?" }
+			],
+			"clientForecast": [
+				{ "at": -2, "text": "How did other teams roll it out?" },
+				{ "at": 5.4, "text": "What exactly did we agree on in March?" }
+			],
+			"influence": [[0, 6.4], [9, 7.2], [17, 8.1], [20, 8.2]]
+		}
+	},
+	"exec": {
+		"user": "Elena Park",
+		"presentation": "Expansion Plan.pdf",
+		"card": {
+			"at": 6.0,
+			"asked": "Elena asked · just now",
+			"quote": "Before we decide, what happened with Denver?",
+			"body": "Denver opened with the same hiring plan. Ramp-up took five months instead of three, so the team moved to a phased launch: open at 60% capacity, then scale each quarter. That plan hit its targets within the year.",
+			"sources": ["Denver launch review.pdf", "Ops retro · Q3"]
+		},
+		"camera": [
+			{ "t": 0, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 2.0, "x": 960, "y": 522, "z": 1.04 },
+			{ "t": 5.2, "x": 800, "y": 500, "z": 1.2 },
+			{ "t": 7.4, "x": 820, "y": 470, "z": 1.38 },
+			{ "t": 12.8, "x": 820, "y": 470, "z": 1.42 },
+			{ "t": 15.0, "x": 560, "y": 560, "z": 1.4 },
+			{ "t": 18.0, "x": 600, "y": 540, "z": 1.3 },
+			{ "t": 20, "x": 620, "y": 535, "z": 1.28 }
+		],
+		"meeting": {
+			"title": "Leadership sync · Expansion go / no-go",
+			"link": "Meeting link · connected",
+			"startClock": 1985,
+			"asker": "Elena",
+			"influenceNote": "The team leans toward a go. Hiring speed is the main risk.",
+			"people": {
+				"Elena": { "role": "COO", "hue": 350 },
+				"Raj": { "role": "Finance", "hue": 210 },
+				"Tom": { "role": "Operations", "hue": 150 }
+			},
+			"lines": [
+				{ "at": -15, "who": "Raj", "text": "The numbers for the new site look solid." },
+				{ "at": -9, "who": "Tom", "text": "Staffing is the risk. We'd need forty hires by June." },
+				{ "at": -3, "who": "Raj", "text": "So it's really a question of timing." },
+				{ "at": 1.0, "who": "Tom", "text": "We've been here before, haven't we?" },
+				{ "at": 4.0, "who": "Elena", "text": "Before we decide, what happened with Denver?" },
+				{ "at": 12.6, "who": "Raj", "text": "A phased launch keeps the risk much lower." },
+				{ "at": 15.6, "who": "Elena", "text": "Agreed. Let's go, phased, starting next quarter." }
+			],
+			"keywords": [
+				{ "at": -10, "text": "new site" },
+				{ "at": -8, "text": "hiring plan" },
+				{ "at": 4.8, "text": "Denver" },
+				{ "at": 13.2, "text": "phased launch" },
+				{ "at": 16.4, "text": "next quarter" }
+			],
+			"userForecast": [
+				{ "at": -6, "text": "Ask Tom for the hiring timeline?" },
+				{ "at": 16.8, "text": "Who owns the phased launch plan?" }
+			],
+			"clientForecast": [
+				{ "at": -2, "text": "What if hiring runs late?" },
+				{ "at": 4.2, "text": "Before we decide, what happened with Denver?" }
+			],
+			"influence": [[0, 6.0], [8, 6.8], [16, 7.9], [20, 8.0]]
+		}
+	}
+}

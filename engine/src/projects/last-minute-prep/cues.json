@@ -1,0 +1,460 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 70,
+	"sections": {
+		"hook": [
+			0,
+			8
+		],
+		"countdown": [
+			8,
+			12
+		],
+		"card1": [
+			12,
+			14
+		],
+		"research": [
+			14,
+			22
+		],
+		"card2": [
+			22,
+			24
+		],
+		"prime": [
+			24,
+			32
+		],
+		"card3": [
+			32,
+			34
+		],
+		"rehearse": [
+			34,
+			42
+		],
+		"card4": [
+			42,
+			44
+		],
+		"call": [
+			44,
+			56
+		],
+		"turn": [
+			56,
+			62
+		],
+		"end": [
+			62,
+			70
+		]
+	},
+	"cards": {
+		"a": {
+			"hook": {
+				"lines": [
+					"Amazon Prime saved us from last‑minute shopping panic.",
+					"What if SpikedAI did the same for last‑minute presentation prep?"
+				],
+				"at": [
+					0.15,
+					2.3
+				],
+				"size": 92
+			},
+			"turn": {
+				"lines": [
+					"Prime delivers what you need, when you need it.",
+					"SpikedAI brings context, before and during the conversation."
+				],
+				"at": [
+					0.15,
+					1.5
+				],
+				"size": 88
+			}
+		},
+		"b": {
+			"hook": {
+				"lines": [
+					"Fast delivery fixed last‑minute shopping.",
+					"Why is meeting prep still last‑minute?"
+				],
+				"at": [
+					0.15,
+					2.3
+				],
+				"size": 100
+			},
+			"turn": {
+				"lines": [
+					"What you need, when you need it.",
+					"Context before and during the conversation."
+				],
+				"at": [
+					0.15,
+					1.5
+				],
+				"size": 96
+			}
+		},
+		"shared": {
+			"card1": {
+				"eyebrow": "01",
+				"lines": [
+					"Research it."
+				],
+				"at": [
+					0.08
+				]
+			},
+			"card2": {
+				"eyebrow": "02",
+				"lines": [
+					"Prepare your Colleague."
+				],
+				"at": [
+					0.08
+				]
+			},
+			"card3": {
+				"eyebrow": "03",
+				"lines": [
+					"Rehearse it."
+				],
+				"at": [
+					0.08
+				]
+			},
+			"card4": {
+				"eyebrow": "04",
+				"lines": [
+					"Bring it in."
+				],
+				"at": [
+					0.08
+				]
+			},
+			"end": {
+				"lines": [
+					"Last‑minute doesn't have to mean",
+					"underprepared."
+				],
+				"at": [
+					0.1,
+					0.55
+				],
+				"size": 104,
+				"shrink": 2.0,
+				"sting": 1.7
+			}
+		}
+	},
+	"scenes": {
+		"countdown": {
+			"clock": [
+				0.0,
+				2.2
+			],
+			"from": "8:41",
+			"to": "8:44",
+			"meetings": [
+				{
+					"title": "Customer meeting",
+					"time": "9:00 AM",
+					"at": 0.25,
+					"soon": true
+				},
+				{
+					"title": "Executive review",
+					"time": "11:30 AM",
+					"at": 0.5
+				},
+				{
+					"title": "Investor call",
+					"time": "2:00 PM",
+					"at": 0.75
+				}
+			]
+		},
+		"research": {
+			"who": "Dana Lee",
+			"role": "CFO",
+			"typeWho": [
+				0.35,
+				1.05
+			],
+			"typeRole": [
+				1.2,
+				1.55
+			],
+			"click": 2.0,
+			"overlay": [
+				2.1,
+				3.3
+			],
+			"toast": [
+				3.3,
+				5.0
+			],
+			"report": [
+				3.45,
+				3.7,
+				3.95
+			],
+			"snapshot": "New CFO. Focused on cost and a clean Q1 rollout.",
+			"keywords": [
+				"renewal",
+				"rollout",
+				"budget"
+			],
+			"focus": "Renewal terms and the Q1 rollout plan"
+		},
+		"prime": {
+			"fly": [
+				0.15,
+				0.7
+			],
+			"uploading": [
+				0.7,
+				1.4
+			],
+			"ready": 1.4,
+			"type": [
+				1.6,
+				2.7
+			],
+			"text": "Walk Dana through Q4 and agree the rollout plan.",
+			"refine": 2.85,
+			"generating": [
+				2.9,
+				3.25
+			],
+			"objectives": [
+				3.3,
+				3.45,
+				3.6
+			],
+			"list": [
+				"Present the Q4 review",
+				"Answer budget questions",
+				"Agree next steps"
+			],
+			"save": 4.15,
+			"saved": 4.55
+		},
+		"rehearse": {
+			"patterns": [
+				0.4,
+				0.6,
+				0.8
+			],
+			"list": [
+				"Wants proof of payback",
+				"Pushes on rollout timing",
+				"Asks what changes in Q1"
+			],
+			"roleplay": 1.6,
+			"ask": [
+				1.8,
+				2.9
+			],
+			"question": "Why commit before Q1?",
+			"answer": [
+				3.0,
+				3.9
+			],
+			"reply": "Because the rollout starts in January.",
+			"meter": [
+				3.6,
+				4.6
+			]
+		},
+		"call": {
+			"camera": [
+				{
+					"t": 0.0,
+					"x": 960,
+					"y": 522,
+					"z": 1.0
+				},
+				{
+					"t": 0.8,
+					"x": 380,
+					"y": 320,
+					"z": 1.9
+				},
+				{
+					"t": 1.6,
+					"x": 300,
+					"y": 312,
+					"z": 2.1
+				}
+			],
+			"cursor": [
+				{
+					"t": 0.15,
+					"x": 900,
+					"y": 560,
+					"o": 0
+				},
+				{
+					"t": 0.35,
+					"x": 860,
+					"y": 520,
+					"o": 1
+				},
+				{
+					"t": 1.05,
+					"x": 180,
+					"y": 309,
+					"o": 1
+				},
+				{
+					"t": 1.6,
+					"x": 180,
+					"y": 309,
+					"o": 1
+				},
+				{
+					"t": 1.8,
+					"x": 180,
+					"y": 309,
+					"o": 0
+				}
+			],
+			"summon": 1.2,
+			"toCall": [
+				1.7,
+				2.3
+			],
+			"rubyJoins": 2.4,
+			"chip": 2.6,
+			"bubbles": [
+				{
+					"who": "Dana",
+					"text": "How fast could we roll this out?",
+					"from": 2.7,
+					"type": [
+						2.8,
+						3.6
+					],
+					"to": 4.0
+				},
+				{
+					"who": "You",
+					"text": "Hey Ruby, can you take that?",
+					"from": 4.05,
+					"type": [
+						4.1,
+						4.8
+					],
+					"to": 5.15
+				},
+				{
+					"who": "Ruby",
+					"text": "Three phases, starting in Q1.",
+					"from": 5.2,
+					"type": [
+						5.3,
+						6.4
+					],
+					"to": 7.5
+				}
+			]
+		}
+	},
+	"vo": [],
+	"foley": {
+		"countdown": {
+			"tick": [
+				0.0,
+				0.73,
+				1.47,
+				2.2
+			],
+			"pop": [
+				0.25,
+				0.5,
+				0.75
+			]
+		},
+		"research": {
+			"click": [
+				2.0
+			],
+			"pop": [
+				3.45,
+				3.7,
+				3.95
+			],
+			"chime": [
+				3.3
+			]
+		},
+		"prime": {
+			"click": [
+				2.85,
+				4.15
+			],
+			"pop": [
+				0.7,
+				3.3,
+				3.45,
+				3.6
+			],
+			"tick": [
+				1.4
+			],
+			"chime": [
+				4.55
+			]
+		},
+		"rehearse": {
+			"click": [
+				1.6
+			],
+			"pop": [
+				0.4,
+				0.6,
+				0.8,
+				1.8
+			],
+			"chime": [
+				4.6
+			]
+		},
+		"call": {
+			"click": [
+				1.2
+			],
+			"whoosh": [
+				1.7
+			],
+			"pop": [
+				2.4,
+				2.7,
+				4.05,
+				5.2
+			],
+			"chime": [
+				2.6
+			]
+		},
+		"whooshBeats": [
+			7.6,
+			11.6,
+			21.6,
+			31.6,
+			41.6,
+			55.6,
+			61.6
+		],
+		"impactBeat": [
+			67.5
+		]
+	}
+}

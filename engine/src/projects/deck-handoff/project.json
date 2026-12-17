@@ -1,0 +1,20 @@
+{
+	"id": "deck-handoff",
+	"type": "film",
+	"title": "Deck handoff",
+	"workspace": "films/deck-handoff",
+	"namespace": "deck-handoff",
+	"timeline": "beats",
+	"fps": 60,
+	"deliverFps": 30,
+	"size": [1920, 1080],
+	"compositions": {
+		"main": { "id": "DeckHandoff", "name": "deck-handoff", "what": "Deck handoff", "placement": "website" }
+	},
+	"fileName": "spikedai-{name}-1080p_{dir}",
+	"voice": null,
+	"score": "score.py",
+	"footage": [],
+	"qa": { "whisper": false, "source": { "bannedExclude": [] } },
+	"manifestNote": "Score is original, synthesised in-house: no samples, no third-party rights."
+}

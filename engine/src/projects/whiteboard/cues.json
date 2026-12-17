@@ -1,0 +1,72 @@
+{
+	"bpm": 96,
+	"fps": 60,
+	"beats": 48,
+	"sections": { "card1": [0, 4], "stage": [4, 31], "card2": [20, 23], "collage": [31, 40], "end": [40, 48] },
+	"cards": {
+		"card1": { "lines": ["Can't visualize it?", "Why not whiteboard it?"], "at": [0.1, 0.95] },
+		"card2": { "lines": ["Not what you had in mind?", "Just ask."], "at": [0.1, 0.75] },
+		"end": { "lines": ["Visualize it.", "Whiteboard it."], "at": [0.1, 0.55], "shrink": 2.0, "sting": 1.7 }
+	},
+	"stage": {
+		"camera": [
+			{ "t": 0.0, "x": 960, "y": 522, "z": 1.0 },
+			{ "t": 0.9, "x": 420, "y": 330, "z": 1.8 },
+			{ "t": 2.2, "x": 300, "y": 320, "z": 1.9 },
+			{ "t": 3.2, "x": 200, "y": 310, "z": 3.4 }
+		],
+		"cursor": [
+			{ "t": 0.3, "x": 900, "y": 560, "o": 0 },
+			{ "t": 0.55, "x": 860, "y": 520, "o": 1 },
+			{ "t": 1.5, "x": 180, "y": 309, "o": 1 },
+			{ "t": 2.3, "x": 180, "y": 309, "o": 1 },
+			{ "t": 2.6, "x": 180, "y": 309, "o": 0 }
+		],
+		"summon": 1.8,
+		"toCall": [2.6, 3.3],
+		"rubyJoins": 3.45,
+		"share": 6.9,
+		"kpis": 7.7,
+		"zoom": [
+			{ "t": 0.0, "z": 1.0 },
+			{ "t": 7.6, "z": 1.0 },
+			{ "t": 8.5, "z": 1.55 },
+			{ "t": 10.0, "z": 1.6 },
+			{ "t": 11.6, "z": 1.35 },
+			{ "t": 17.0, "z": 1.35 }
+		],
+		"bubbles": [
+			{ "who": "You", "text": "Hey Ruby, can you put our Q4 numbers on the whiteboard?", "from": 3.8, "type": [4.0, 5.9], "to": 6.45 },
+			{ "who": "Ruby", "text": "On it.", "from": 6.5, "type": [6.55, 6.75], "to": 7.5 }
+		],
+		"montage": [
+			{ "beat": 23, "card": "note" },
+			{ "beat": 24, "card": "kpis" },
+			{ "beat": 25, "card": "table" },
+			{ "beat": 26, "card": "bar" },
+			{ "beat": 27, "card": "line" },
+			{ "beat": 28, "card": "pie" },
+			{ "beat": 29, "card": "diagram" },
+			{ "beat": 30, "card": "diagramEdit" }
+		],
+		"montageSpeed": 1.6
+	},
+	"collage": {
+		"first": 0.15,
+		"step": 0.38,
+		"pull": [0.0, 3.6],
+		"tiles": ["Diagram", "Bar chart", "Big numbers", "Note", "Pie chart", "Line chart", "Table", "Minutes"]
+	},
+	"vo": [],
+	"foley": {
+		"stage": {
+			"click": [1.8],
+			"whoosh": [2.6],
+			"pop": [3.45, 7.7, 11.875, 12.5, 13.125, 13.75, 14.375, 15.0, 15.625, 16.25, 17.025, 17.405, 17.785, 18.165, 18.545, 18.925, 19.305, 19.685],
+			"tick": [6.5],
+			"chime": [6.9]
+		},
+		"whooshBeats": [3.6, 19.6, 22.6, 30.6, 39.6],
+		"impactBeat": [45.5]
+	}
+}

@@ -319,16 +319,17 @@ const Center = ({ t, st, M, pulse }) => {
 				Autopilot {ap > 0.5 ? 'ON' : 'OFF'}
 			</Pill>
 			<Pill r={{ x: 680, y: T.objectives.y, w: 150, h: 32 }} color={RED} icon="plug">Integrations <span style={{ fontWeight: 800 }}>2 to fix</span></Pill>
-			<Pill r={{ x: 840, y: T.objectives.y, w: 98, h: 32 }} color={GREEN} icon="bot">Ruby</Pill>
-			<Pill r={T.presentation} color={GREEN} icon="monitor" style={{ transform: `scale(${1 + 0.12 * Math.sin(Math.PI * pres)})` }}>
-				<span style={{ color: '#86efac' }}>Presentation</span> {pres > 0.5 ? 'SpikedAI Rollout.pdf' : 'test.pdf'}
+			<Pill r={{ x: 840, y: T.objectives.y, w: 98, h: 32 }} color={GREEN} icon="bot">{st.colleagueLabel ?? 'Ruby'}</Pill>
+			{/* opt-in (deck-handoff): `presentationLabel` replaces the file name, `presentationGlow` (0-1) lights the pill */}
+			<Pill r={T.presentation} color={GREEN} icon="monitor" style={{ transform: `scale(${1 + 0.12 * Math.sin(Math.PI * pres)})`, ...(st.presentationGlow ? { background: rgba(GREEN, 0.08 + 0.2 * st.presentationGlow), boxShadow: `0 0 ${26 * st.presentationGlow}px ${rgba(GREEN, 0.6)}` } : null) }}>
+				<span style={{ color: '#86efac' }}>Presentation</span> {st.presentationLabel ?? (pres > 0.5 ? 'SpikedAI Rollout.pdf' : 'test.pdf')}
 			</Pill>
 			<Pill r={T.client} color={GREEN} icon="users">
 				<span style={{ maxWidth: 104, overflow: 'hidden', textOverflow: 'ellipsis' }}>{st.client ?? 'All Docs'}</span>
 				<Ic name="chevron" size={12} />
 			</Pill>
 			<Pill r={{ x: 1312, y: T.objectives.y, w: 52, h: 32 }} color="#d4d4d8" style={{ border: `1px solid ${BORDER}`, background: 'transparent' }}><Ic name="user" size={13} /><Ic name="chevron" size={12} /></Pill>
-			<Pill r={{ x: 1374, y: T.objectives.y, w: 142, h: 32 }} color={GREEN} icon="user">Priya Raman <Ic name="chevron" size={12} /></Pill>
+			<Pill r={{ x: 1374, y: T.objectives.y, w: 142, h: 32 }} color={GREEN} icon="user">{st.userLabel ?? 'Priya Raman'} <Ic name="chevron" size={12} /></Pill>
 
 			{/* ask bar on its red-tinted band */}
 			<div style={{ position: 'absolute', left: 361, top: Y0 + 60, width: 1174, height: 92, background: 'linear-gradient(180deg, rgba(127,29,29,0.22), rgba(127,29,29,0.08))', borderTop: `1px solid ${rgba(RED, 0.18)}`, borderBottom: `1px solid ${rgba(RED, 0.18)}` }} />
@@ -449,7 +450,7 @@ const RightPanel = ({ t, st, M }) => {
 					{q && (
 						<Fresh key={q.at} at={q.at} t={t}>
 							<div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 10.5, fontWeight: 800, color: BLUE, letterSpacing: '0.08em' }}>
-								<span style={{ width: 6, height: 6, borderRadius: '50%', background: BLUE }} /> DETECTED · MAYA
+								<span style={{ width: 6, height: 6, borderRadius: '50%', background: BLUE }} /> DETECTED · {(M.asker ?? 'Maya').toUpperCase()}
 							</div>
 							<div style={{ marginTop: 5, fontSize: 13, fontWeight: 600 }}>{q.text}</div>
 						</Fresh>
@@ -460,7 +461,7 @@ const RightPanel = ({ t, st, M }) => {
 				<div style={{ position: 'absolute', left: 1552, top: Y0 + 548, width: 352, height: 200, borderRadius: 12, border: `1px solid ${BORDER}`, background: '#0b0b10' }}>
 					<div style={{ position: 'absolute', left: 16, top: 14, display: 'flex', alignItems: 'center', gap: 8, fontSize: 16.5, fontWeight: 600 }}><Ic name="sparkles" size={13} color={INDIGO} /> Revenue Influence</div>
 					<div style={{ position: 'absolute', left: 14, top: 50, width: 324, height: 136, borderRadius: 10, border: `1px solid ${BORDER}`, padding: 12 }}>
-						<div style={{ width: 196, fontSize: 12.5, lineHeight: 1.45, color: '#d4d4d8' }}>Maya is engaged on rollout and integrations. The security review is the open item.</div>
+						<div style={{ width: 196, fontSize: 12.5, lineHeight: 1.45, color: '#d4d4d8' }}>{M.influenceNote ?? 'Maya is engaged on rollout and integrations. The security review is the open item.'}</div>
 						<div style={{ position: 'absolute', right: 12, top: 12, width: 82, height: 56, borderRadius: 8, background: '#000', border: `1px solid ${BORDER}`, textAlign: 'right', padding: '6px 9px' }}>
 							<div style={{ fontSize: 9, color: C.text2, letterSpacing: '0.1em' }}>LIVE</div>
 							<div style={{ fontSize: 19, fontWeight: 800, color: GREEN, fontVariantNumeric: 'tabular-nums' }}>{inf.toFixed(1)}/10</div>

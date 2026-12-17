@@ -6,6 +6,7 @@
 //   1. the workspace pack     <workspace>/<id>/ (campaign) or <workspace>/films/<id>/ (film), from templates/campaign|film
 //   2. the engine source      engine/src/projects/<id>/, from templates/engine-campaign|engine-film
 //   3. the registration       a line in engine/src/projects/registry.js, so the compositions appear in Studio
+//   4. the ignore rule        engine/public/<namespace>/ in .gitignore (generated audio/footage never gets committed)
 // A new project renders as soon as it is created (placeholder hook + end card), so the loop is testable from minute one.
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -56,7 +57,16 @@ export function scaffold(argv) {
 	text = text.replace('// svf:imports', `import { compositions as ${camel(id)} } from './${id}/index.js';\n// svf:imports`).replace('\t// svf:projects', `\t{ id: '${id}', compositions: ${camel(id)} },\n\t// svf:projects`);
 	writeFileSync(reg, text);
 
-	console.log(`created ${kind} "${id}"\n  workspace pack : ${wsDir}\n  engine source  : ${engDir}\n  registered     : engine/src/projects/registry.js\n`);
+	// the pipeline writes voice/score/footage into engine/public/<namespace>/: keep it out of git
+	const ignore = path.join(REPO, '.gitignore');
+	const entry = `engine/public/${namespace}/`;
+	let ign = readFileSync(ignore, 'utf8');
+	if (!ign.split('\n').includes(entry)) {
+		ign = ign.includes('# svf:public') ? ign.replace('# svf:public', `${entry}\n# svf:public`) : `${ign.replace(/\n*$/, '\n')}${entry}\n`;
+		writeFileSync(ignore, ign);
+	}
+
+	console.log(`created ${kind} "${id}"\n  workspace pack : ${wsDir}\n  engine source  : ${engDir}\n  registered     : engine/src/projects/registry.js\n  gitignored     : ${entry}\n`);
 	if (kind === 'campaign') {
 		console.log(`next:
   1. fill in ${path.join(wsDir, '00-brief', 'brief.md')} (paste the brief verbatim) and ${path.join(wsDir, '01-strategy', 'claims-truth-table.md')}

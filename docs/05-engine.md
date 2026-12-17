@@ -105,5 +105,7 @@ for looking; deliverables always come from `svf render` so they get the 30 fps c
 ## Adding a project
 
 `svf new campaign|film <id>`. It copies `templates/engine-<kind>/` into `engine/src/projects/<id>/`, creates the workspace pack from
-`templates/<kind>/`, and adds the project to `registry.js`. A new project renders immediately.
-To create one by hand: make the folder with a `project.json` and an `index.js` exporting `compositions`, then add it to `registry.js`.
+`templates/<kind>/`, adds the project to `registry.js`, and adds `engine/public/<namespace>/` to `.gitignore` (above the
+`# svf:public` marker) so generated voice, score and footage never get committed. A new project renders immediately.
+To create one by hand: make the folder with a `project.json` and an `index.js` exporting `compositions`, add it to `registry.js`,
+and add `engine/public/<namespace>/` to `.gitignore`.
